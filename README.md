@@ -2,4 +2,4 @@
 
 | 课题 | 阶段 | 进度 |
 | --- | --- | --- |
-| [R001 VLow 结构整理](R001-vlow-tail/README.md) | S01 风险结构提取 | I008 复用框架补 K 回调，连续行情回归一致，保留 VLow-009 |
+| [R001 VLow 结构整理](R001-vlow-tail/README.md) | S01 风险结构提取 | VLow-009 已在 master 68ca402 正式采用，三组回归通过 |
