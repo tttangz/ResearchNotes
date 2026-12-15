@@ -2,7 +2,7 @@
 
 ## 当前进度
 
-[S01 持仓结构与收盘处理](S01-position-structure.md) 的 I001 已完成，三组 CLI 对照通过。研究候选 VHigh-002 保留在 research/vhigh_tail，尚未正式采用。仅本地提交，未推送。
+[S01 持仓结构与收盘处理](S01-position-structure.md) 的 I001 已完成，三组 CLI 对照通过。用户授权测试通过后正式采用。研究分支 4c87b49 与 master f48985d 均已推送并核对远端。详见[正式采用](S01-position-structure.md#正式采用)。
 
 ## 目标与授权
 
