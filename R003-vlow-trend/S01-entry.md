@@ -14,4 +14,22 @@ I002 只等回撤导致 USELESS 所有滑窗消失，12-04 的 0.08259 延续数
 - I002（VLow-012）311 表面净亏 7.58，但旧高点使全部滑窗消失，淘汰。补回踩又在 9 日 19:07 高位入场亏 6.88，不能据此选版。
 - I003（VLow-013）旧高点在下降消失且没有有效突破时解除。3123 与 31 在 USELESS 逐笔、权益和轮次一致。全限下 12 日 06:30 突破 0.07518，09:15 低点 0.07556 在 10:00 确认，原权限与距离有效但无信号。3223 于 10:02 以 0.07704 首仓，14:07 小鱼尾减仓，17:42 全平，净赚 0.82，无法补足原包络。暂不叠加回踩机制。
 - 13 日 00:15 确认右 V 0.07570，收盘快照 no_pair，普通首仓 no_signal，01:14 距离失效。最近相仿的 12 日 09:15 左 V 0.07556 为弱 V，不满足 DoubleVDistanceOK 的左强条件。00:45 强 V 0.07151 相差约 5.67 倍左 ATR，超过 2 倍。并非新增限制导致。13 日 08:30 的另一笔双 V 亏 6.56，双 V 不改，仅观察。
-- 结论仅限开发缓存，缺乏独立上涨样本。保留 31 为后续研究对照，不采用正式版。go vet ./...、go test ./... 和研究包 race 通过。研究分支和档案仅本机提交，未推送。自动审批拒绝 Quantum 上传，全部原件仅本机 TZPC。行情库前后 SHA-256 一致，未同步覆盖。
+- 结论仅限开发缓存，缺乏独立上涨样本。保留 31 为后续研究对照，不采用正式版。go vet ./...、go test ./... 和研究包 race 通过。研究分支和档案仅本机提交，未推送。用户确认后已完成关键回测归档，详见下表。行情库前后 SHA-256 一致，未同步覆盖。
+
+## Quantum 归档
+2026-12-17 经用户确认，以下 12 份已归档。逐一核对本地六文件与 [原始摘要](runs.md)，归档工具均返回 uploaded_verified。其余 31 份 CLI 结果仅本机 TZPC，全部本地原件保留。
+
+|来源及组合|运行 ID|归档工具 SHA-256|
+|---|---|---|
+|VLow-010 B ETH|ce11e3cb4ce9d24c2a4d2852d91ff54b|88a107f6e3d772b20b185a2ad263fbdd5f36f69858bb70894060a010427619f7|
+|VLow-010 B SKYAI|27bf05b41d91c28b0c1e7428f2cf2fc2|6d72b436d7cf0ddae3d396a60172851ded9b6f60017cb279619421208edde16f|
+|VLow-010 B USELESS|7ab6e768e80c683da149b84f16d96959|e948ae329bcddb9d657e69c0290fd6d5a81ae8f8385ac3a6cfeb7e28239ea390|
+|VLow-011 31 ETH|23a918b0e0cf61a85cb3d83aafc6f390|cedc5deb0fec0837876b4ba97496276635253af22ebe2281c027373009fe65ed|
+|VLow-011 31 SKYAI|883d58ba603373b9ef5ef3e693a39181|c9d76e364aa44484aed9b01b7dd28f4348e1a189d3f4254a83acf320c70c6455|
+|VLow-011 31 USELESS|f29bc3627c236e660caad3dccc65b228|0aba3993344228fbf02d6c1c1bbf34f57d0107fe021b7dd1b7d53b46b5d68218|
+|VLow-011 32 ETH|d8dc5d30c0327c4016f3d12cc98c1fc3|52f73cef7b3bae7f84673c540028c3f50f748d804acdc3f4fb1a7c1db13aaa5b|
+|VLow-011 32 SKYAI|60e087b5f32abe09c447ff13062fbc9a|9d86762236bed2b676f4397dbfac96d011c9a0980aedd1e4824fec41f08e500e|
+|VLow-011 32 USELESS|96a8a77eff73aca69a58a1c0d041c5aa|2b04b84a51c62db5cfdec5ed8810b9a90cd61fdf1ec424b62bc9697cc8fde9a1|
+|VLow-012 311 USELESS|f2256e1e7b89934a18511d3fed72fbe7|108b2e3f30228a890e21d2b0e73822d4a00cf46b57cf1d8a54283ab1d952f2a4|
+|VLow-013 3223 USELESS|d4d3eebf087aad8d88b92a23083b9f93|308fa71d3647b79f1a184b7e17c57916ed8b8ce320dc0329043ef80b61dbe226|
+|工作台 USELESS|63a7ec02fe95b1dbc4bfbbf08fcaefb4|0bb02a5e5a6ae2837e5afb2ecefdcefc29c22d459b720e23ecc9a200d03c1530|

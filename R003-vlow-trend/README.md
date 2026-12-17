@@ -9,3 +9,5 @@
 工作台原件 63a7ec02fe95b1dbc4bfbbf08fcaefb4 六文件另存 master/output/backtests，CLI 在研究树 output/backtests。
 ## 进度
 [S01 首仓对照](S01-entry.md) 完成首轮对照，等待共同讨论。未达震荡保本目标，未正式采用。暂留 VLow-011 组合 31，参数源 f29bc3627c236e660caad3dccc65b228。复现请检出对应提交或另建工作树。详见[完整对照](runs.md)。下一步讨论 10 日结构破坏与 13 日双 V。
+
+[Quantum 归档清单](S01-entry.md#quantum-归档) 中 12 份已回读校验，其余 31 份仅本机 TZPC。
