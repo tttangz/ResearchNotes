@@ -4,4 +4,4 @@
 | --- | --- | --- |
 | [R001 VLow 结构整理](R001-vlow-tail/README.md) | S01 风险结构提取 | VLow-009 已在 master 68ca402 正式采用，三组回归通过 |
 | [R002 VHigh 镜像重构](R002-vhigh-tail/README.md) | S01 持仓结构与收盘处理 | VHigh-002 已在 master f48985d 正式采用，三组回归通过 |
-| [R003 VLow 结构趋势优化](R003-vlow-trend/README.md) | S03 / I014 | 首减后只恢复原峰的 S1、G1 待独立验证，阴跌段未再改善 |
+| [R003 VLow 结构趋势优化](R003-vlow-trend/README.md) | S03 / I015 | 阴跌暂收尾，停阶梯，暂不加统一 EMA 或 EXP5 门槛，观察平台收复 |
