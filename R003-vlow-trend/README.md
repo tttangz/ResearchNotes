@@ -1,5 +1,7 @@
 # R003 VLow 结构趋势优化
 
+当前进度见 [I045 后冻结决策](#i045-后冻结决策)。D5H、A3H 等待新行情，X10 单独封存。
+
 ## 目标与授权
 2026-12-17 人机共同决策。先研究方向 2 的 B 方案，允许错过底部，观察突破后首次更高低点。方向 1 暂缓。用户允许在研究版删减组合机制、调参，控制复杂度，双 V 保持原逻辑并复盘漏开。仅研究，不合入正式版。
 优先减少 USELESS 阴跌试错、震荡接近保本，检查趋势机会损失。固定 Bitget、默认、100 USDT、10 倍、1m 回放、15m 主周期、预热 600，开费 0、平费 0.12%。本金回撤按规范默认，权益回撤上限待定。未指定硬预算。
@@ -123,3 +125,161 @@
 ## I045 后候选范围
 
 用户收敛到 D5H、A3H 两个核心版本。后续新行情优先按 I043 两组原参数验证。A5H、D9H 只留归因，A3C 留作 H2 复核。尚未独立复核的小鱼尾强端回吐 10%（I026–027）与降温保线重置比例 C（I029）留档，均未进入两组。I022 已完成近似等量缩仓对照。
+
+## I045 后冻结决策
+
+用户确认只冻结 D5H、A3H 两个主候选。研究分支 research/r003_vlow，VLow-035，提交 `700b9749b3d7e0f740efc6f3defad49b3c2c4aeb`。两个版本均保留原强左双 V、C08、H2 和小鱼尾 40% → 20%。D5H 为趋势候选，A3H 为均衡候选。A5H、D9H 不参加首轮独立验证。冻结已完成，独立验证待新行情，尚未判定达标，未正式采用。
+
+[I043 运行索引](S03-matrix.md) 中两组共 22 份运行的完整参数、提交号及 [132 个文件摘要](S03-matrix-sha256.md) 已复核。包含延长后的 BTW。11 段仅作研发证据。配置用 BTW 举例，验证只复制后替换 market.symbol、start、end。指纹取 params 按键排序、紧凑 JSON、UTF-8 的 SHA256。
+
+下一步先记录新行情的选取理由、区间及与研发样本的重叠情况，再按同一区间运行两个版本。分别观察已平收益和末仓、最大权益与本金回撤、最低净额、趋势机会、盈利转亏及 H2 退出后的走势和重入。两组都有 H2，单靠组间差异无法归因 H2。保留首轮结果，再讨论强端回吐。
+
+### D5H
+
+参数指纹 `e1425dd517dd47dc48bf0c4a10b40f1f9b82d8db4d08af70963f49f31741b171`。
+
+```json
+{
+  "strategy_name": "r003_vlow",
+  "research_version": "VLow-035",
+  "market": {
+    "exchange": "bitget",
+    "symbol": "BTWUSDT",
+    "start": "2026-12-09T03:00",
+    "end": "2026-12-19T03:00",
+    "raw_interval": "1m",
+    "use_cache": true
+  },
+  "trading": {
+    "usdt_num": 100,
+    "leverage": 10,
+    "signal_interval": "15m"
+  },
+  "params": {
+    "entry_max_ema_deviation_ratio": 0.05,
+    "entry_max_ema_distance_atr": 2.5,
+    "entry_min_ema_deviation_ratio": 0.025,
+    "full_close_raise_distance_atr": 20,
+    "full_close_raise_distance_max_ratio": 0.4,
+    "full_close_raise_distance_min_ratio": 0.2,
+    "large_tail_acceleration_base_ratio": 0.05,
+    "large_tail_extreme_one_bar_ratio": 0.2,
+    "large_tail_extreme_three_bar_ratio": 0.35,
+    "large_tail_extreme_two_bar_ratio": 0.25,
+    "small_tail_lower_atr": 2,
+    "small_tail_lower_ratio": 0.03,
+    "small_tail_upper_atr": 4,
+    "small_tail_upper_ratio": 0.08,
+    "v_low_distance_atr": 6,
+    "v_low_distance_max_ratio": 0.12,
+    "v_low_distance_min_ratio": 0.06,
+    "decline_scope": 1,
+    "decline_highs": 3,
+    "retest_mode": 0,
+    "weak_pair": 0,
+    "reduce_mask": 4,
+    "reserve_steps": 0.8,
+    "add_policy": 3,
+    "raise_below_steps": 1,
+    "four_pct": 50,
+    "four_frequency": 0,
+    "stair_above_steps": 0,
+    "restore_rule": 0,
+    "add_environment": 0,
+    "skip_add_paths": 4,
+    "window_wait_mode": 0,
+    "growth_mode": 0,
+    "tail_heat": 0,
+    "tail_no_block": 0,
+    "tail_min_sell": 50,
+    "tail_loose": 40,
+    "tail_tight": 20,
+    "tail_min_step_mode": 1,
+    "tail_life": 3,
+    "four_trend": 1,
+    "four_add_guard": 1,
+    "core_allocation": 6,
+    "core_cap": 0.8,
+    "round_guard": 2,
+    "round_threshold": 0.02
+  }
+}
+```
+
+### A3H
+
+参数指纹 `fca52cddccf3a00174f8d43920a15021980f4fa382989abc58856a925fdccb98`。
+
+```json
+{
+  "strategy_name": "r003_vlow",
+  "research_version": "VLow-035",
+  "market": {
+    "exchange": "bitget",
+    "symbol": "BTWUSDT",
+    "start": "2026-12-09T03:00",
+    "end": "2026-12-19T03:00",
+    "raw_interval": "1m",
+    "use_cache": true
+  },
+  "trading": {
+    "usdt_num": 100,
+    "leverage": 10,
+    "signal_interval": "15m"
+  },
+  "params": {
+    "entry_max_ema_deviation_ratio": 0.05,
+    "entry_max_ema_distance_atr": 2.5,
+    "entry_min_ema_deviation_ratio": 0.025,
+    "full_close_raise_distance_atr": 20,
+    "full_close_raise_distance_max_ratio": 0.4,
+    "full_close_raise_distance_min_ratio": 0.2,
+    "large_tail_acceleration_base_ratio": 0.05,
+    "large_tail_extreme_one_bar_ratio": 0.2,
+    "large_tail_extreme_three_bar_ratio": 0.35,
+    "large_tail_extreme_two_bar_ratio": 0.25,
+    "small_tail_lower_atr": 2,
+    "small_tail_lower_ratio": 0.03,
+    "small_tail_upper_atr": 4,
+    "small_tail_upper_ratio": 0.08,
+    "v_low_distance_atr": 6,
+    "v_low_distance_max_ratio": 0.12,
+    "v_low_distance_min_ratio": 0.06,
+    "decline_scope": 1,
+    "decline_highs": 3,
+    "retest_mode": 0,
+    "weak_pair": 0,
+    "reduce_mask": 4,
+    "reserve_steps": 0.8,
+    "add_policy": 3,
+    "raise_below_steps": 1,
+    "four_pct": 50,
+    "four_frequency": 0,
+    "stair_above_steps": 0,
+    "restore_rule": 0,
+    "add_environment": 0,
+    "skip_add_paths": 4,
+    "window_wait_mode": 0,
+    "growth_mode": 0,
+    "tail_heat": 0,
+    "tail_no_block": 0,
+    "tail_min_sell": 50,
+    "tail_loose": 40,
+    "tail_tight": 20,
+    "tail_min_step_mode": 1,
+    "tail_life": 0,
+    "four_trend": 2,
+    "four_add_guard": 0,
+    "core_allocation": 6,
+    "core_cap": 0.8,
+    "round_guard": 2,
+    "round_threshold": 0.02
+  }
+}
+```
+
+### 封存 X10
+
+[I026、I027 历史记录](S03-tail-line.md) 中的 X10 使用 VLow-027，提交 `f6a7f1b93631293aad7e049130d18bfb33609944`，八份报告参数一致，指纹 `daf8ca8ce5ab697a1ab21e5826093471b8d78d1bad1ec64781b0c7c7533ec4ed`。旧实验从 40% → 20% 调到 40% → 10%，八段合计增加约 20.62 USDT，但强端 15% 只增加约 1.76。旧版 tail_min_step_mode 为 0，当前为 1，不能将旧收益套用给新组合。
+
+后续重点讨论在两个冻结版本的副本中仅将 tail_tight 从 20 改成 10，分别观察急涨锁利和洗盘后续涨的代价。当前未启用，也未追加调参。
