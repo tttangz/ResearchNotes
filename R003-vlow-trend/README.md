@@ -1,6 +1,6 @@
 # R003 VLow 结构趋势优化
 
-当前使用 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`。见 [I046 合并回归验证](I046-merge.md)。[I047 首批冻结验证](S04-validation.md) 已完成三段 Bitget 合约与币安 COLLECT 永续。X10 单独封存。
+当前使用 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`。见 [I046 合并回归验证](I046-merge.md) 与 [I049 加仓结论](S04-validation.md#i049-结果)。[I047 首批冻结验证](S04-validation.md) 已完成三段 Bitget 合约与币安 COLLECT 永续。X10 单独封存。
 
 ## VLow 交易理念与研究共识
 
@@ -8,7 +8,7 @@
 
 ### 现在从哪里继续
 
-- I047 已启动，继续验证冻结的 **D5H 和 A3H**。用户略偏 D5H，两者差距不大，尚未选定正式版。X10 留给之后专门讨论。没有新样本时，不在旧数据上继续筛参数。
+- I049 后研究 HEAD 为 VLow-037 1d45301，新增路径开关默认关闭。继续验证冻结的 **D5H 和 A3H**。用户略偏 D5H，两者差距不大，尚未选定正式版。X10 留给之后专门讨论。没有新样本时，不在旧数据上继续筛参数。
 - 当前从 `TDealBot/research/vlow_tail/` 运行，分支 `research/vlow_tail`，策略名 `r003_vlow`，合并提交 `a6e080e` 对应 VLow-036。不要在旧的同名 R003 工作树开发。先核对实际 HEAD、分支、研究规范和最近记录。冻结配置示例中的 BTW 仅为示例行情。
 - 人机共同确定目标和取舍。Codex 负责实现、回测、逐笔分析、证据和档案维护。可以主动质疑、删减和设计反证，避免每一步都请用户重述偏好。机制意图确实不清楚时，先查文档和成交路径，再带具体案例询问。正式采用由用户决定。
 
@@ -326,3 +326,7 @@ I046 前使用独立工作树 research/r003_vlow，基于 master 6b3143694664791
 用户授权合并并保留原 R003 分支。工作树 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`，VLow-036 a6e080e。CLI 并列注册 vlow_structure、r003_vlow。保留原分支 700b974 和工作树。复制 output/backtests 下 1519 组共 9114 文件、.tmp 下 1570 文件，并逐个比对 SHA256。两地配置指向同一 master 行情库。原始文件只在本地复制，未上传。
 
 [22 组新旧运行索引及摘要](I046-merge.md)。新构建通过 go vet ./...、go test ./... 和两个研究包竞态检测。794 条成交、216 轮和 199920 条分钟权益逐字节一致。7778 条日志、13328 条快照排除运行标识与写入时间后一致。缓存摘要与 I045 一致。合并及回归完成，冻结参数未变。下一步等待新行情，未正式采用。合并提交 a6e080e 与回归档案 8772524 已推送并核对远端。按用户后续授权清理了本地和远端 research/r003_vlow 分支，两个旧分支末端 700b974、c4c2d25 均可从 research/vlow_tail 追溯。旧工作树保留在 700b974（detached HEAD），仅供本机历史复查。新研究继续使用 research/vlow_tail。
+
+## I048–I049 减仓后加仓
+
+[完整 BLESS、ETH、BCH 和十段补充对照](S04-validation.md#i048-减仓后加仓成本门槛)。不普遍放宽。仅颈线恢复保留观察。冻结版本不变。研究代码和本轮档案本地提交，尚未推送。
