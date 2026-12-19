@@ -4,4 +4,4 @@
 | --- | --- | --- |
 | [R001 VLow 结构整理](R001-vlow-tail/README.md) | S01 风险结构提取 | VLow-009 已在 master 68ca402 正式采用，三组回归通过 |
 | [R002 VHigh 镜像重构](R002-vhigh-tail/README.md) | S01 持仓结构与收盘处理 | VHigh-002 已在 master f48985d 正式采用，三组回归通过 |
-| [R003 VLow 结构趋势优化](R003-vlow-trend/README.md) | I061 场景与首仓归因 | 保留 D5H W2，分开评价趋势参与和选错时的损失 |
+| [R003 VLow 结构趋势优化](R003-vlow-trend/README.md) | I063 连亏后普通首仓 | 保留 D5H W2，A 待独立验证 |
