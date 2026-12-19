@@ -2,7 +2,7 @@
 
 ## 当前主研究版本 DFH
 
-用户在 [I069](I069-dfh.md) 后确认以 **DFH** 开展后续研究。A 为对照，DH、AFL 留作历史归因。研究分支 `research/vlow_tail`，策略 `r003_vlow`，[I070 指标重构](#i070-结果) VLow-055 `3cbe793e73cde69c7333bf766fe1de8802424f25`。下表列出相对该提交默认预设的全部覆盖项，已核对两版各 13 份报告。默认预设与实盘配置保持原样。
+用户在 [I069](I069-dfh.md) 后确认以 **DFH** 开展后续研究。A 为对照，DH、AFL 留作历史归因。研究分支 `research/vlow_tail`，策略 `r003_vlow`，[I071 业务命名](#i071-结果) VLow-056 `dbb900e27e57138b0a791a9f488c96e05eaaf8c4`。下表列出相对该提交默认预设的全部覆盖项，已核对两版各 13 份报告。默认预设与实盘配置保持原样。
 
 |参数|DFH|A|
 |---|---:|---:|
@@ -235,3 +235,13 @@ VLow-055 `3cbe793e73cde69c7333bf766fe1de8802424f25`，research/vlow_tail。[重�
 - indicators/structure/vshape 内 Descending 提供有效颈线和突破结果。DFH 逐根维护 F、H、辅助高点并输出只读快照。策略只将环境映射到禁入、禁加与定量。历史研究开关保留。
 - indicators/performance.LossStreak 消费策略实例和方向独立的成交结算数据。首仓结算后从累计净额扣回本轮净额，全平按差值更新。无行情重放，无跨实例恢复。策略保留三轮阈值、适用路径和减半动作。
 - 530 笔成交、133 轮、127920 个权益点逐字节相同，合计净额 438.94 U。8528 条快照与 4829 条日志仅忽略顶层 run_id、log_timestamp，逐条相同。报告除版本、提交、运行 ID 和运行起止时间相同。go vet ./...、go test ./...、指标和 R003 策略包竞态通过。此为原样本回归，不计作新行情验证。
+
+## I071 DFH 业务命名
+
+I070 的 13 段六文件哈希通过。保留档案代号 DFH，公共指标和调用改用下降趋势业务名称。沿用 I070 参数与区间，核对原始成交、轮次、权益及消除运行元数据后的日志、快照和报告。
+
+### I071 结果
+
+研究代号继续使用 DFH。VLow-056 `dbb900e27e57138b0a791a9f488c96e05eaaf8c4`，research/vlow_tail。指标入口为 vshape.Downtrend，配置为 DowntrendConfig，视图为 DowntrendView。DowntrendSnapshot 中 D、F、H 依次对应 StructureBroken、LowerHighsAndLows、ConfirmedDowntrend。解除状态为 BreakoutRelease。结构 ID 改用 downtrend_ 前缀。旧参数键与日志快照键保留。基础 Descending 供内置策略及旧研究策略独立使用，单独保留。
+- [I070 原版](I070-sha256.md)与[I071 回归](I071-sha256.md)使用同一组 13 段 DFH 配置。530 笔成交、133 轮与 127920 个分钟权益点逐字节相同，合计净额 438.94 U。8528 条快照和 4829 条日志除顶层 run_id、log_timestamp 外逐条相同。报告仅忽略版本、提交、运行 ID 和运行起止时间。六文件留本机 output/backtests。
+- go vet ./...、go test ./...、vshape 与 R003 策略包竞态测试通过。此为命名回归，独立行情验证仍待开展。
