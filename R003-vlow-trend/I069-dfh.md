@@ -1,5 +1,7 @@
 # I069 DFH 组合实验
 
+**研究决定**　用户确认 DFH 为主研究版本，A 为对照。见[参数与职责](S05-framework.md#当前主研究版本-dfh)。
+
 [研究结论](S05-framework.md#i069-结果) · [52 次运行与哈希](I069-sha256.md)。沿用 I068 的 13 份 A 配置。loss_study=1，down_study=0，decline_scope=1。按 down_add_study、f_window_add、f_release 的顺序，A 为 0/0/0，DH 为 4/0/0，AFL 为 0/1/1，DFH 为 4/1/1。xETH 是旧 ETH。含未平仓，金额 U，回撤 %，差相对 A，回撤差为百分点。
 
 |段|版|净额|已平|末仓|回撤|净差|已平差|末仓差|回撤差|加仓|H2|
