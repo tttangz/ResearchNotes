@@ -1,6 +1,6 @@
 # R003 VLow 结构趋势优化
 
-当前使用 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`。见 [I046 合并回归验证](I046-merge.md)。[I047 首批冻结验证](S04-validation.md) 已完成三段合约，COLLECT 市场待确认。X10 单独封存。
+当前使用 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`。见 [I046 合并回归验证](I046-merge.md)。[I047 首批冻结验证](S04-validation.md) 已完成三段 Bitget 合约与币安 COLLECT 永续。X10 单独封存。
 
 ## VLow 交易理念与研究共识
 
