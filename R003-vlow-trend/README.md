@@ -8,6 +8,7 @@
 
 ### 现在从哪里继续
 
+- [I112 关闭核心仓独立抬线](I112-disable-core-raise.md) INIT +24.60 U，旧 13 段 −1.32 U。
 - [I111 INIT 核心仓归因](I111-init-core.md) 单样本诊断，不调整基准。
 - [I110 两低点间峰值](I110-between-peak.md) 修复 P15 继续保留。
 - [I109 跨轮滑窗修复](I109-weak-window.md) P15 单独回归，最近强 V 查找不变，INIT 21:02 成交。
