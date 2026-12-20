@@ -8,6 +8,8 @@
 
 ### 现在从哪里继续
 
+- [I103 INIT](I103-init.md) 优先验证 U2、T2，组合多 4.69 U。首轮 P15 与末轮长下影有反例。维持原基准待讨论。
+
 - [I102 策略周期收盘失效](I102-close.md) 已采用 **J10 + P15 + 方案 3**，VLow-075 的 `entry_distance_current_only=1`。按[当前完整参数](I102-close.md#baseline)继续，保留最高价永久失效作独立对照。
 
 - [I101 放宽 EMA 距离](I101-ema.md) 组合方案接到 BLESS，暂不调整主基准。
