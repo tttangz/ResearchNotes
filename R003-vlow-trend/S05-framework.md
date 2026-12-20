@@ -2,7 +2,9 @@
 
 <a id="当前主研究版本-f"></a>
 
-## 当前主研究版本 J10 + P15 + 方案 3 + U2 + T2 + G30
+## 当前主研究版本 J10 + P15 + 方案 3 + U2 + T2 + G30（跨轮修复，关闭核心仓独立抬线）
+
+I113 用户确定采用 I112 关闭组。以 I112 各段关闭组完整参数为准，weak_window_first=1、confirmed_interval_bars=15、require_between_peak=0、disable_core_raise=1。两套研究预设只改最后一项，旧配置显式 0 仍为历史对照。17 段逐字节核对成交、权益和轮次。
 
 用户确认采用 G30，沿用原降温撤线，tail_life=3、tail_keep_mode=0，当前余仓分钟收盘毛浮盈启动金额 tail_float_usdt=满仓保证金 × 30%，100 U 配置取 30。保留 EMA 和 8 ATR 原路径，L1、L2 均不采用。
 
@@ -12,7 +14,7 @@ I104 起采用 I103 UT 组合。U2 取消辅助 VHigh 上方首仓及加仓减�
 
 I110 修复 P15 固定，唯一变化 disable_core_raise=1 在 raiseCoreStop 入口返回。验证 INIT 能否保留 15:39 加仓，检查全样本回吐、回撤和未平仓。保留 H2、结构锚点与动态核心仓，开关默认 0 复现 I110。
 
-[I112 结果](I112-disable-core-raise.md) 保留默认开启，关闭版作对照。
+[I112 结果](I112-disable-core-raise.md) 用户复核后采用关闭组，开启组仅供历史对照。
 
 [I111 INIT 核心仓归因](I111-init-core.md) 单样本检查核心仓抬线对加仓路径的影响。
 
