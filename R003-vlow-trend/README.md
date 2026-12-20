@@ -8,7 +8,9 @@
 
 ### 现在从哪里继续
 
-- 用户已选定 [J10 新研究基准](S05-framework.md#当前主研究版本-f)。[RIVER 复核](S05-framework.md#i094-后基准决定与-river-复核) 后待讨论普通首仓。
+- [I095 正式确认后候选间隔](I095-interval.md) 5/10/15 根对照完成，待讨论 P15，未改主基准。
+
+- 用户已选定 [J10 新研究基准](S05-framework.md#当前主研究版本-f)。[RIVER 复核](S05-framework.md#i094-后基准决定与-river-复核) 后优先审阅新高候选间隔。
 
 - [I094 J5](I094-reentry.md) 对照完成，后续采用 J10。
 
