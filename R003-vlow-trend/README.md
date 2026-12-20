@@ -1,12 +1,14 @@
 # R003 VLow 结构趋势优化
 
-当前使用 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`。见 [I046 合并回归验证](I046-merge.md) 与 [I049 加仓结论](S04-validation.md#i049-结果)。[I047 首批冻结验证](S04-validation.md) 已完成三段 Bitget 合约与币安 COLLECT 永续。X10 单独封存。
+当前使用 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`。见 [I046 合并回归验证](I046-merge.md) 与 [I049 加仓结论](S04-validation.md#i049-结果)。[I047 首批冻结验证](S04-validation.md) 已完成三段 Bitget 合约与币安 COLLECT 永续。X10 历史版本保留，F 叠加对照见 [I085](I085-tail.md)。
 
 ## VLow 交易理念与研究共识
 
 **Codex 恢复上下文时先读这里，再读 [当前基准与后续清单](S05-framework.md)、[历史冻结参数](#i045-后冻结决策) 和 [合并回归](I046-merge.md)。** 这份记录保存取舍理由。用户后续改变决定时，同时修订这里和相应实验记录。优先继续当前会话，不因历史长就要求用户从头介绍策略。
 
 ### 现在从哪里继续
+
+- [I085 F 叠加 X10](S05-framework.md#i085-f-叠加-x10) [已完成](I085-tail.md)，建议暂留 F。打损收回留作最后一项机制研究。
 
 [大鱼尾与小鱼尾的分工](F-master.md#大鱼尾与小鱼尾的分工) 已记录。大鱼尾保留原逻辑，本阶段不做专项优化。
 
