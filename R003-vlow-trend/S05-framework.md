@@ -2,9 +2,9 @@
 
 <a id="当前主研究版本-f"></a>
 
-## 当前主研究版本 J10 + P15 + 方案 3 + U2 + T2 + G30（跨轮修复，关闭核心仓独立抬线）
+## 当前主研究版本 J10 + P10 + 方案 3 + U2 + T2 + G30（跨轮修复，关闭核心仓独立抬线）
 
-I113 用户确定采用 I112 关闭组。以 I112 各段关闭组完整参数为准，weak_window_first=1、confirmed_interval_bars=15、require_between_peak=0、disable_core_raise=1。两套研究预设只改最后一项，旧配置显式 0 仍为历史对照。17 段逐字节核对成交、权益和轮次。
+I114 收尾决定采用 [P10 完整参数](I114-P10.json)（100 U），P15 为候选对照，仅将 confirmed_interval_bars 从 10 改为 15。沿用 weak_window_first=1、require_between_peak=0、disable_core_raise=1。暂停调参，等待独立行情。两套通用预设仅同步间隔，完整复现以归档参数为准。
 
 用户确认采用 G30，沿用原降温撤线，tail_life=3、tail_keep_mode=0，当前余仓分钟收盘毛浮盈启动金额 tail_float_usdt=满仓保证金 × 30%，100 U 配置取 30。保留 EMA 和 8 ATR 原路径，L1、L2 均不采用。
 
