@@ -1,0 +1,19 @@
+{
+  "v_low_distance_atr": 6,
+  "v_low_distance_min_ratio": 0.06,
+  "v_low_distance_max_ratio": 0.12,
+  "entry_max_ema_distance_atr": 2.5,
+  "entry_min_ema_deviation_ratio": 0.025,
+  "entry_max_ema_deviation_ratio": 0.05,
+  "full_close_raise_distance_atr": 20,
+  "full_close_raise_distance_min_ratio": 0.2,
+  "full_close_raise_distance_max_ratio": 0.4,
+  "small_tail_lower_atr": 2,
+  "small_tail_lower_ratio": 0.03,
+  "small_tail_upper_atr": 4,
+  "small_tail_upper_ratio": 0.08,
+  "large_tail_extreme_one_bar_ratio": 0.2,
+  "large_tail_extreme_two_bar_ratio": 0.25,
+  "large_tail_extreme_three_bar_ratio": 0.35,
+  "large_tail_acceleration_base_ratio": 0.05
+}
