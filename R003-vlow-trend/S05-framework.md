@@ -2,13 +2,21 @@
 
 <a id="当前主研究版本-f"></a>
 
-## 当前主研究版本 J10 + P10 + 双阈值 + U2 + T2 + G30（跨轮修复，关闭核心仓独立抬线）
+## 当前主研究版本 J10 + L10 + 双阈值 + U2 + T2 + G30（跨轮修复，关闭核心仓独立抬线）
 
-I116 采用 [P10 完整参数](I116-P10.json)（100 U），[P15](I116-P15.json) 为候选对照，仅将 confirmed_interval_bars 从 10 改为 15。沿用 weak_window_first=1、require_between_peak=0、disable_core_raise=1。暂停调参，等待独立行情。两套通用预设本轮仅同步双阈值，完整复现以归档参数为准。见 [I116 决策](I115-p10-controls.md#i116-基准确认)。
+I122 采用 [L10 完整参数](I122-L10.json)（100 U），W2 保持开启。相对 I116 仅将 interval_from_low 改为 1。后续单独对照开关 W2，长上影暂缓。
+
+历史 I116 采用 [P10 完整参数](I116-P10.json)（100 U），[P15](I116-P15.json) 为候选对照，仅将 confirmed_interval_bars 从 10 改为 15。沿用 weak_window_first=1、require_between_peak=0、disable_core_raise=1。暂停调参，等待独立行情。两套通用预设本轮仅同步双阈值，完整复现以归档参数为准。见 [I116 决策](I115-p10-controls.md#i116-基准确认)。
 
 用户确认采用 G30，沿用原降温撤线，tail_life=3、tail_keep_mode=0，当前余仓分钟收盘毛浮盈启动金额 tail_float_usdt=满仓保证金 × 30%，100 U 配置取 30。保留 EMA 和 8 ATR 原路径，L1、L2 均不采用。
 
 I104 起采用 I103 UT 组合。U2 取消辅助 VHigh 上方首仓及加仓减半，保留下方与原买回规则。T2 仅过热强端当分钟额外判断 10% 回吐。沿用 F，W2 每档名义金额预算 round_budget_pct 默认 4，K2 仅保留调参能力，不再独立验证。R 淘汰，four_add_guard=3。普通首仓采用双阈值 entry_distance_current_only=3，保留当前价限制。
+
+### I122 采用 L10，复盘 RIVER（回测前登记）
+
+按 I121 L10 原参数固定主基准。回放 xRIVER、RIVERext，以 I121 同区间成交、轮次和权益为核对依据，对照 I120 P10/P15 与 I121 L15 查差异。两段重叠，不累计。W2 开关另起一轮。
+
+[I122 复盘](I122-river.md) 两段复跑等价，最大差额来自防守抬线与 J10 买回联动。
 
 ### I121 低点间隔下沉（回测前登记）
 
