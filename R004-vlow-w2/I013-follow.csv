@@ -1,0 +1,48 @@
+sample,opened,shape,next,when
+xSKY12,12-05 13:02,12-05 18:45,risk_first,12-05 20:20
+RIVERext,12-13 13:46,12-13 19:15,breakout_add,12-13 19:15
+RIVERext,12-20 01:23,12-20 19:45,no_follow,
+BLESSext,12-12 22:16,12-13 21:15,risk_first,12-13 22:03
+BLESSext,12-19 11:01,12-19 14:45,add_double_v_neckline,12-19 16:00
+BLESSext,12-19 19:43,12-20 08:45,risk_first,12-20 10:47
+xUSELESS,12-10 10:31,12-10 15:30,add_double_v_neckline,12-10 16:30
+xUSELESS,12-13 08:31,12-13 13:15,breakout_add,12-13 14:45
+xUSELESS,12-13 08:31,12-13 17:45,breakout_add,12-13 17:45
+xUSELESS,12-14 13:08,12-14 16:15,add_double_v_neckline,12-14 19:15
+INITfull,11-13 09:36,11-13 12:30,risk_first,11-13 13:21
+INITfull,11-13 09:36,11-13 15:00,breakout_add,11-13 15:00
+INITfull,11-15 05:46,11-15 12:15,add_double_v_neckline,11-15 12:45
+INITfull,11-16 22:16,11-17 05:30,breakout_add,11-17 10:30
+INITfull,11-18 23:03,11-19 03:45,breakout_add,11-19 03:45
+INITfull,11-18 23:03,11-19 06:30,breakout_add,11-19 07:30
+INITfull,11-20 07:16,11-20 13:15,no_follow,
+INITfull,11-21 20:46,11-22 12:00,breakout_add,11-22 12:00
+INITfull,11-23 01:48,11-23 06:15,risk_first,11-23 08:27
+INITfull,11-24 11:33,11-25 15:30,breakout_add,11-25 15:30
+INITfull,11-29 12:49,11-30 00:15,risk_first,11-30 08:47
+INITfull,11-30 11:33,11-30 17:45,risk_first,11-30 18:18
+INITfull,11-30 20:10,12-01 10:45,breakout_add,12-01 12:45
+INITfull,12-03 05:43,12-03 13:15,risk_first,12-03 14:15
+INITfull,12-03 05:43,12-03 14:45,breakout_add,12-03 15:00
+INITfull,12-04 14:42,12-05 04:45,risk_first,12-05 06:39
+INITfull,12-07 05:02,12-07 07:30,breakout_add,12-07 13:30
+INITfull,12-07 05:02,12-08 01:30,add_double_v_neckline,12-08 01:45
+INITfull,12-07 05:02,12-09 12:15,no_follow,
+INITfull,12-09 18:16,12-10 09:15,breakout_add,12-10 15:45
+INITfull,12-12 21:48,12-13 10:45,breakout_add,12-13 13:00
+xBTW,12-13 12:18,12-13 14:45,no_follow,
+xBTW,12-18 12:31,12-18 18:30,risk_first,12-18 20:03
+xSYN,12-13 09:16,12-13 13:15,breakout_add,12-13 15:45
+N4,10-02 15:57,10-02 23:30,risk_first,10-03 02:47
+N4,10-02 15:57,10-03 03:00,breakout_add,10-03 04:30
+N4,10-03 18:38,10-04 01:15,breakout_add,10-04 01:15
+N4,10-03 18:38,10-04 08:00,breakout_add,10-04 08:00
+xETH,12-10 05:01,12-10 15:00,risk_first,12-10 16:11
+xETH,12-11 12:16,12-11 14:45,no_follow,
+xSKY11,11-29 05:16,11-30 07:15,breakout_add,11-30 07:15
+xCOLLECT,12-13 20:46,12-14 01:45,risk_first,12-14 06:16
+xCOLLECT,12-13 20:46,12-14 06:45,risk_first,12-14 07:44
+xCOLLECT,12-18 08:31,12-18 18:45,breakout_add,12-18 19:00
+xZRO,10-31 03:01,10-31 14:15,risk_first,10-31 15:33
+BCH,12-11 18:03,12-11 23:15,add_double_v_neckline,12-12 00:00
+ETH,12-18 14:02,12-18 18:45,add_double_v_neckline,12-18 19:00
