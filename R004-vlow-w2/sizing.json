@@ -1,0 +1,28 @@
+{
+  "catalog": "distance-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "B12",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.12
+      }
+    },
+    {
+      "name": "B20",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2
+      }
+    }
+  ]
+}
