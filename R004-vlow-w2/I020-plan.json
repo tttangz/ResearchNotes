@@ -1,0 +1,36 @@
+{
+  "catalog": "I020-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "B20",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/off012.exe",
+      "template": "I019-template.json",
+      "research_version": "R004-012",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "release_on_new_low_signal": 0,
+        "scale_normal_add": 0,
+        "disable_new_low_add": 0,
+        "budget_expiry_bars": 0
+      }
+    },
+    {
+      "name": "Q1N",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/off012.exe",
+      "template": "I019-template.json",
+      "research_version": "R004-012",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "release_on_new_low_signal": 2,
+        "scale_normal_add": 0,
+        "disable_new_low_add": 0,
+        "budget_expiry_bars": 0
+      }
+    }
+  ]
+}

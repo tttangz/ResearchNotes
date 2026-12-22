@@ -1,0 +1,22 @@
+[
+  {
+    "id": "SKYAI",
+    "group": "continuous",
+    "exchange": "bitget",
+    "symbol": "SKYAIUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-16T00:00",
+    "end": "2026-12-23T00:00"
+  },
+  {
+    "id": "ERA",
+    "group": "continuous",
+    "exchange": "bitget",
+    "symbol": "ERAUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-10-25T00:00",
+    "end": "2026-11-10T00:00"
+  }
+]
