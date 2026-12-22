@@ -1,0 +1,74 @@
+{
+  "catalog": "stage-more-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "S20-O",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/stage.exe",
+      "template": "stage-template.json",
+      "research_version": "R004-004",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "skip_normal_first": 1,
+        "all_add_budget": 0,
+        "add_budget_enabled": 1,
+        "round_budget_ratio": 0.04,
+        "staged_add_budget": 0,
+        "after_tail_ratio": 0.1
+      }
+    },
+    {
+      "name": "S20-A",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/stage.exe",
+      "template": "stage-template.json",
+      "research_version": "R004-004",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "skip_normal_first": 1,
+        "all_add_budget": 0,
+        "add_budget_enabled": 1,
+        "round_budget_ratio": 0.04,
+        "staged_add_budget": 1,
+        "after_tail_ratio": 0.04
+      }
+    },
+    {
+      "name": "S20-B",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/stage.exe",
+      "template": "stage-template.json",
+      "research_version": "R004-004",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "skip_normal_first": 1,
+        "all_add_budget": 0,
+        "add_budget_enabled": 1,
+        "round_budget_ratio": 0.04,
+        "staged_add_budget": 1,
+        "after_tail_ratio": 0.2
+      }
+    },
+    {
+      "name": "S20-C",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/stage.exe",
+      "template": "stage-template.json",
+      "research_version": "R004-004",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "skip_normal_first": 1,
+        "all_add_budget": 0,
+        "add_budget_enabled": 1,
+        "round_budget_ratio": 0.04,
+        "staged_add_budget": 1,
+        "after_tail_ratio": 0.1
+      }
+    }
+  ]
+}
