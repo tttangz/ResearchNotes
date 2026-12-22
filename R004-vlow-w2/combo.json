@@ -1,0 +1,18 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "D10",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/backtest.exe",
+      "template": "research.json",
+      "research_version": "R004-002",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.1,
+        "all_add_budget": 1
+      }
+    }
+  ]
+}

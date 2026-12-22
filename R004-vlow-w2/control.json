@@ -1,0 +1,14 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "A",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/backtest.exe",
+      "template": "research.json",
+      "research_version": "R004-002",
+      "params": {}
+    }
+  ]
+}

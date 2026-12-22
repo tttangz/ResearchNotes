@@ -1,0 +1,93 @@
+[
+  {
+    "id": "xSKY12",
+    "group": "R004",
+    "exchange": "bitget",
+    "symbol": "SKYAIUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-04T12:00",
+    "end": "2026-12-16T12:00",
+    "used_by": [
+      "R003"
+    ],
+    "tags": [
+      "强趋势",
+      "洗盘"
+    ],
+    "focus": "12-06 01:00 至 12-07 17:30 强势上涨"
+  },
+  {
+    "id": "RIVERext",
+    "group": "R004",
+    "exchange": "bitget",
+    "symbol": "RIVERUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-11T00:00",
+    "end": "2026-12-20T21:00",
+    "used_by": [
+      "R003"
+    ],
+    "tags": [
+      "洗盘",
+      "阴跌",
+      "反转"
+    ],
+    "focus": "12-15 17:00 附近假突破，12-18 洗盘后重新入场"
+  },
+  {
+    "id": "BLESSext",
+    "group": "R004",
+    "exchange": "bitget",
+    "symbol": "BLESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-11T00:00",
+    "end": "2026-12-20T21:00",
+    "used_by": [
+      "R003"
+    ],
+    "tags": [
+      "阴跌",
+      "暴跌反抽"
+    ],
+    "focus": "12-18 04:00 低位反抽"
+  },
+  {
+    "id": "xUSELESS",
+    "group": "R004",
+    "exchange": "bitget",
+    "symbol": "USELESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-04T12:00",
+    "end": "2026-12-15T00:00",
+    "used_by": [
+      "R003"
+    ],
+    "tags": [
+      "宽幅震荡",
+      "阴跌"
+    ],
+    "focus": "12-09 21:00 至 12-12 05:00 阴跌中的重复首仓"
+  },
+  {
+    "id": "INITfull",
+    "group": "R004",
+    "exchange": "bitget",
+    "symbol": "INITUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-09T19:00",
+    "end": "2026-12-21T02:00",
+    "used_by": [
+      "R003"
+    ],
+    "tags": [
+      "高波动",
+      "反转"
+    ],
+    "focus": "12-17 21:00 附近的滑窗资格"
+  }
+]

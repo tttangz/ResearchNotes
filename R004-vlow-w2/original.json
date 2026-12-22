@@ -1,0 +1,13 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "master",
+      "workdir": "../../TDealBot/master",
+      "cli": "bin/backtest.exe",
+      "template": "base.json",
+      "research_version": "R004-001"
+    }
+  ]
+}
