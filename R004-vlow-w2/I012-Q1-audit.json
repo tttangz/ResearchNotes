@@ -1,0 +1,19 @@
+{
+  "catalog": "distance-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "Q1",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/release007.exe",
+      "template": "I012-template.json",
+      "research_version": "R004-007",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "release_on_new_low_signal": 1,
+        "audit_w2": 1
+      }
+    }
+  ]
+}
