@@ -1,0 +1,50 @@
+# R004 交接 · 2026-12-22
+
+继续使用现有工作树 `TDealBot/research/vlow_tail` 和 `ResearchNotes/R004-vlow-w2`。先看 [I010 与 I011 结论](README.md)、[逐信号结果](audit-evaluated.csv) 和 [分组表](audit-summary.csv)。
+
+保留 B20 基准和 B16 对照。20% 和 16% 是首仓允许亏损占单方向满仓保证金的上限，超额按预算缩量。全局 VLow 距离上限 12%。小鱼尾减仓或四滑窗跌破触发后，继续按 4% 保护整轮。
+
+I011 每次只放行一个受限信号。101 个完全错过信号中有 88 个可比较已平轮，35 个达标，集中在 10 轮，只有 2 个在最近风险后出现正式升级。不要把同轮各次放行收益相加。尚未测试永久解除。后续可在新独立行情上验证四滑窗后反复受限且原仓风险已回到预算内的场景。
+
+## 完整报告范围
+
+[清单](I011-archive.csv) 每行对应 Quantum 的一个 backtests/<run_id>.zip。sha256 为归档工具按固定顺序计算的六文件内容摘要，market_sha256 为批次记录的行情摘要。早期筛选保留研究记录、计划和结果表，原始报告本次仅选 I010 和 I011。
+
+| 分组 | 数量 | 研究版本 | research/vlow_tail 提交 |
+| --- | ---: | --- | --- |
+| B20、B16 | 各 17 | R004-005 | 30c00c1f25aabdadb992eaebf7de419817743af4 |
+| audit 等价诊断 | 17 | R004-006 | 17cc68768b382dc6db7482dc3d1b940138274d0e |
+| pass 单次放行 | 131 | R004-006 | 17cc68768b382dc6db7482dc3d1b940138274d0e |
+
+## 恢复与复核
+
+同机已有完整报告可跳过下载。换机按 master 的 `tools/research/archive/README.md` 配置本机 Quantum 凭据。在 `TDealBot/master` 执行下列 PowerShell。只查一个机会时可先按 run_id 筛选清单。全量复核需完整下载。
+
+~~~powershell
+go build -o bin/research-archive.exe ./tools/research/archive
+if ($LASTEXITCODE) { throw 'build failed' }
+$root = '../research/vlow_tail/output/backtests'
+$rows = Import-Csv '../../ResearchNotes/R004-vlow-w2/I011-archive.csv'
+foreach ($row in $rows) {
+    $id = $row.run_id
+    $result = ./bin/research-archive.exe -root $root download $id
+    if ($LASTEXITCODE -or $result -notin @("$id restored_verified sha256=$($row.sha256)", "$id identical sha256=$($row.sha256)")) { throw "Check $id" }
+    $report = Get-Content "$root/$id/backtest.report.json" -Raw -Encoding utf8 | ConvertFrom-Json
+    if ($report.git_commit -ne $row.commit -or $report.run_id -ne $id -or $report.status -ne 'succeeded') { throw "Invalid report $id" }
+    if ($row.group -eq 'pass' -and "w$($report.params.pass_minute)" -ne $row.case) { throw "Invalid minute $id" }
+}
+~~~
+
+从 `TDealBot/research/vlow_tail` 执行。以下脚本按归档清单读取报告，不依赖原机器的 runs.csv，会重新生成研究档案中的计划和统计表。运行前确认没有未保存的改动，运行后用 git diff 比较。
+
+~~~powershell
+$n = '../../../ResearchNotes/R004-vlow-w2'
+python "$n/audit_plans.py" --archive
+if ($LASTEXITCODE) { throw 'plan check failed' }
+python "$n/audit_review.py" compare --archive
+if ($LASTEXITCODE) { throw 'comparison failed' }
+python "$n/audit_summary.py"
+git -C $n diff -- .
+~~~
+
+已在临时目录验证 INITfull 的 w29917768 可从 Quantum 恢复，摘要、提交和放行分钟一致。用本机原件按清单复算后，audit-baselines、audit-cases、audit-samples、audit-evaluated 和 audit-summary 五份 CSV 与原件逐字节一致。

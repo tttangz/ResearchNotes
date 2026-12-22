@@ -1,6 +1,6 @@
 """Run from research/vlow_tail. Generate one batch plan per sample."""
 from pathlib import Path
-import csv,json,collections
+import csv,json,collections,sys
 p=Path(__file__).resolve().parent
 def read(f):return list(csv.DictReader(f.open(encoding='utf8')))
 def save(f,rows):
@@ -11,10 +11,16 @@ def load(i,k):return [json.loads(l) for l in path(i,k).open(encoding='utf8')]
 def report(i):return json.loads(path(i,'report').read_bytes())
 def key(z):return (z['position_id'],z['data']['tag'],z['data']['signal'])
 def blocked(z):return z['data']['full']>z['data']['allowed']+1e-9
+def batch(sample=None):
+ if '--archive' not in sys.argv:
+  return read(Path('output','audit' if sample is None else 'audit-'+sample,'runs.csv'))
+ return [dict(name=x['sample'],variant=x['case'] or 'audit',run_id=x['run_id'],market_sha256=x['market_sha256'])
+         for x in read(p/'I011-archive.csv')
+         if (x['group']=='audit' if sample is None else x['group']=='pass' and x['sample']==sample)]
 def collect():
  base={x['sample']:x for x in read(p/'I010-runs.csv') if x['variant']=='B20'}
  plans=json.loads((p/'audit.json').read_bytes())
- runs=read(Path('output/audit/runs.csv'));assert len(runs)==17
+ runs=batch();assert len(runs)==17
  allcases=[];refs=[]
  for r in runs:
   n=r['name'];i=r['run_id'];j=base[n]['run_id']

@@ -65,7 +65,7 @@ def main():
   cc=[c for c in cases if c['sample']==r['sample']]
   trades,rr=describe(r,cc)
   if 'compare' in sys.argv and cc:
-   runs={x['variant']:x for x in read(Path('output','audit-'+r['sample'],'runs.csv'))}
+   runs={x['variant']:x for x in batch(r['sample'])}
    assert len(runs)==len(cc)
    for c in cc:compare(r,c,runs[c['case']],trades,rr)
  print('rounds',sum(x['risk_rounds'] for x in refs),sum(x['blocked_rounds'] for x in refs))
