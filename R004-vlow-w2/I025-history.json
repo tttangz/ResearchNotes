@@ -1,0 +1,14 @@
+{
+  "catalog": "distance-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "master",
+      "workdir": "../../TDealBot/master",
+      "cli": "bin/r004-i025.exe",
+      "template": "I024-template.json",
+      "research_version": "R004-master",
+      "params": {}
+    }
+  ]
+}
