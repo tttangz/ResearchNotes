@@ -1,0 +1,65 @@
+{
+  "catalog": "distance-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "D12",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {}
+    },
+    {
+      "name": "G11",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {
+        "v_low_distance_max_ratio": 0.11
+      }
+    },
+    {
+      "name": "G10",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {
+        "v_low_distance_max_ratio": 0.1
+      }
+    },
+    {
+      "name": "F11",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {
+        "first_distance_cap": 0.11
+      }
+    },
+    {
+      "name": "F10",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {
+        "first_distance_cap": 0.1
+      }
+    },
+    {
+      "name": "B16",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/distance.exe",
+      "template": "distance-template.json",
+      "research_version": "R004-005",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.16
+      }
+    }
+  ]
+}
