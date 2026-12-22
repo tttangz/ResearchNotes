@@ -1,0 +1,26 @@
+coin,release,source,risk_time,risk_event,risk_price,15m_close,recovered,matched
+PHA,10-03 04:30,breakout_add,10-03 02:47,reduce,0.0717,0.07448,True,True
+PHA,10-04 01:15,breakout_add,10-03 23:44,four,0.06818,0.06937,True,True
+PHA,10-04 08:00,breakout_add,10-04 07:28,reduce,0.0687,0.06963,True,True
+PHA,10-05 10:45,breakout_add,10-05 04:41,four,0.07408,0.0766,True,True
+PHA,10-08 21:00,breakout_add,10-08 18:46,four,0.06214,0.06304,True,True
+PHA,10-09 16:45,breakout_add,10-09 15:00,reduce,0.06036,0.06091,True,True
+PHA,10-19 16:00,breakout_add,10-19 11:39,four,0.04777,0.05123,True,True
+PHA,10-21 10:45,breakout_add,10-21 06:31,reduce,0.05772,0.05828,True,True
+PHA,10-22 01:30,breakout_add,10-21 19:56,reduce,0.05998,0.06031,True,True
+PHA,10-22 10:00,breakout_add,10-22 06:45,reduce,0.06167,0.06243,True,True
+PHA,10-22 11:15,breakout_add,10-22 10:19,four,0.06108,0.06258,True,True
+BLESS,11-26 04:15,add_double_v_neckline,11-26 00:21,four,0.016056,0.017332,True,True
+BLESS,12-04 03:45,add_double_v_neckline,12-04 02:32,reduce,0.011743,0.01226,True,True
+BLESS,12-08 00:30,breakout_add,12-07 17:09,reduce,0.015172,0.018885,True,True
+BLESS,12-13 03:15,breakout_add,12-12 22:30,reduce,0.012173,0.012813,True,True
+BLESS,12-13 12:30,breakout_add,12-13 08:52,reduce,0.01387,0.014236,True,True
+BLESS,12-19 16:00,add_double_v_neckline,12-19 12:53,reduce,0.009353,0.009694,True,True
+BLESS,12-20 12:30,add_double_v_neckline,12-20 11:00,four,0.009309,0.009454,True,True
+SKYAI,11-30 07:15,breakout_add,11-30 06:34,reduce,0.03318,0.03355,True,True
+SKYAI,11-30 12:00,add_double_v_neckline,11-30 11:38,four,0.0336,0.03475,True,True
+SKYAI,12-02 12:30,add_double_v_neckline,12-02 03:45,reduce,0.03256,0.03294,True,True
+SKYAI,12-02 22:00,breakout_add,12-02 19:15,four,0.03258,0.03301,True,True
+SKYAI,12-04 04:15,breakout_add,12-04 02:20,four,0.02873,0.02922,True,True
+SKYAI,12-04 14:45,breakout_add,12-04 13:56,four,0.0285,0.02916,True,True
+SKYAI,12-06 11:30,breakout_add,12-06 06:47,four,0.02213,0.02353,True,True
