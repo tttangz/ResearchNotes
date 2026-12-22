@@ -1,0 +1,44 @@
+[
+  {
+    "id": "PHA",
+    "group": "continuous",
+    "exchange": "bitget",
+    "symbol": "PHAUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-10-02T11:00",
+    "end": "2026-10-26T18:00",
+    "used_by": [
+      "R003",
+      "R004"
+    ]
+  },
+  {
+    "id": "BLESS",
+    "group": "continuous",
+    "exchange": "bitget",
+    "symbol": "BLESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-24T22:00",
+    "end": "2026-12-20T21:00",
+    "used_by": [
+      "R003",
+      "R004"
+    ]
+  },
+  {
+    "id": "SKYAI",
+    "group": "continuous",
+    "exchange": "bitget",
+    "symbol": "SKYAIUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-29T02:00",
+    "end": "2026-12-16T12:00",
+    "used_by": [
+      "R003",
+      "R004"
+    ]
+  }
+]
