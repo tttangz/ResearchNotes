@@ -1,0 +1,36 @@
+{
+  "catalog": "distance-samples.json",
+  "select": {
+    "ids": [
+      "xETH"
+    ]
+  },
+  "variants": [
+    {
+      "name": "w29945475",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29945475
+      }
+    },
+    {
+      "name": "w29948103",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29948103
+      }
+    }
+  ]
+}

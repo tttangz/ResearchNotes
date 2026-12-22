@@ -1,0 +1,816 @@
+{
+  "catalog": "distance-samples.json",
+  "select": {
+    "ids": [
+      "INITfull"
+    ]
+  },
+  "variants": [
+    {
+      "name": "w29909070",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29909070
+      }
+    },
+    {
+      "name": "w29909222",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29909222
+      }
+    },
+    {
+      "name": "w29911745",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29911745
+      }
+    },
+    {
+      "name": "w29911967",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29911967
+      }
+    },
+    {
+      "name": "w29914731",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29914731
+      }
+    },
+    {
+      "name": "w29917188",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917188
+      }
+    },
+    {
+      "name": "w29917410",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917410
+      }
+    },
+    {
+      "name": "w29917430",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917430
+      }
+    },
+    {
+      "name": "w29917532",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917532
+      }
+    },
+    {
+      "name": "w29917552",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917552
+      }
+    },
+    {
+      "name": "w29917659",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917659
+      }
+    },
+    {
+      "name": "w29917676",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917676
+      }
+    },
+    {
+      "name": "w29917678",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917678
+      }
+    },
+    {
+      "name": "w29917685",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917685
+      }
+    },
+    {
+      "name": "w29917710",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917710
+      }
+    },
+    {
+      "name": "w29917768",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917768
+      }
+    },
+    {
+      "name": "w29917773",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917773
+      }
+    },
+    {
+      "name": "w29917825",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917825
+      }
+    },
+    {
+      "name": "w29917830",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917830
+      }
+    },
+    {
+      "name": "w29917845",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29917845
+      }
+    },
+    {
+      "name": "w29918206",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29918206
+      }
+    },
+    {
+      "name": "w29918288",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29918288
+      }
+    },
+    {
+      "name": "w29918334",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29918334
+      }
+    },
+    {
+      "name": "w29918385",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29918385
+      }
+    },
+    {
+      "name": "w29919205",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29919205
+      }
+    },
+    {
+      "name": "w29921600",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29921600
+      }
+    },
+    {
+      "name": "w29923097",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29923097
+      }
+    },
+    {
+      "name": "w29927896",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29927896
+      }
+    },
+    {
+      "name": "w29931135",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29931135
+      }
+    },
+    {
+      "name": "w29932396",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29932396
+      }
+    },
+    {
+      "name": "w29932500",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29932500
+      }
+    },
+    {
+      "name": "w29932545",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29932545
+      }
+    },
+    {
+      "name": "w29932815",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29932815
+      }
+    },
+    {
+      "name": "w29933865",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29933865
+      }
+    },
+    {
+      "name": "w29937092",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29937092
+      }
+    },
+    {
+      "name": "w29938020",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29938020
+      }
+    },
+    {
+      "name": "w29939660",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29939660
+      }
+    },
+    {
+      "name": "w29940285",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29940285
+      }
+    },
+    {
+      "name": "w29941770",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29941770
+      }
+    },
+    {
+      "name": "w29942715",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29942715
+      }
+    },
+    {
+      "name": "w29942852",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29942852
+      }
+    },
+    {
+      "name": "w29942866",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29942866
+      }
+    },
+    {
+      "name": "w29943330",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29943330
+      }
+    },
+    {
+      "name": "w29943691",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29943691
+      }
+    },
+    {
+      "name": "w29943915",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29943915
+      }
+    },
+    {
+      "name": "w29944257",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29944257
+      }
+    },
+    {
+      "name": "w29944410",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29944410
+      }
+    },
+    {
+      "name": "w29952165",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29952165
+      }
+    },
+    {
+      "name": "w29952182",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29952182
+      }
+    },
+    {
+      "name": "w29952300",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29952300
+      }
+    },
+    {
+      "name": "w29952315",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29952315
+      }
+    },
+    {
+      "name": "w29952515",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29952515
+      }
+    },
+    {
+      "name": "w29952646",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29952646
+      }
+    },
+    {
+      "name": "w29955982",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29955982
+      }
+    },
+    {
+      "name": "w29956142",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29956142
+      }
+    },
+    {
+      "name": "w29956350",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29956350
+      }
+    },
+    {
+      "name": "w29956365",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29956365
+      }
+    },
+    {
+      "name": "w29956454",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29956454
+      }
+    },
+    {
+      "name": "w29956467",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29956467
+      }
+    },
+    {
+      "name": "w29956502",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29956502
+      }
+    },
+    {
+      "name": "w29957580",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29957580
+      }
+    },
+    {
+      "name": "w29960224",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/audit.exe",
+      "template": "audit-template.json",
+      "research_version": "R004-006",
+      "params": {
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "audit_w2": 1,
+        "pass_minute": 29960224
+      }
+    }
+  ]
+}
