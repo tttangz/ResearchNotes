@@ -6,4 +6,4 @@
 | [R002 VHigh 镜像重构](R002-vhigh-tail/README.md) | S01 持仓结构与收盘处理 | VHigh-002 已在 master f48985d 正式采用，三组回归通过 |
 | [R003 VLow 结构趋势优化](R003-vlow-trend/README.md) | [I127 最终历史验收](R003-vlow-trend/I127-acceptance.md) | J10 + L10 + 双阈值 + U2 + T2 + G30，跨轮修复，关闭核心仓独立抬线。W2 开启 4%，取消普通加仓限次 |
 | [R004 VLow W2](R004-vlow-w2/README.md) | [I025 正式版复验完成](R004-vlow-w2/I025.md) | Q1W 已迁入 master，未部署。首仓预算、加仓预算和小鱼尾浮盈启动统一按一档名义金额计算。[交接文档](R004-vlow-w2/handoff.md) · [后续课题](R004-vlow-w2/follow-up.md) |
-| [R005 双 V 配对与加仓资格](R005-vlow-double-v/README.md) | I001 完成 22 段四版对照 | 方案 4、6 在样本内等价，方案 3 额外影响两段。保留原版 |
+| [R005 双 V 配对与震荡环境](R005-vlow-double-v/README.md) | [已结案 · SKYAI 与震荡环境指标](R005-vlow-double-v/handoff.md) | 维持正式版，仅保留方案 4 作为历史候选。震荡环境指标暂缓，留作震荡型策略研究线索 |
