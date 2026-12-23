@@ -1,0 +1,28 @@
+{
+  "catalog": "../R004-vlow-w2/I020-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "C50-on",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r006-002.exe",
+      "template": "I002-template.json",
+      "research_version": "R006-002",
+      "params": {
+        "initial_core_ratio": 0.5,
+        "add_budget_enabled": 1
+      }
+    },
+    {
+      "name": "C50-off",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r006-002.exe",
+      "template": "I002-template.json",
+      "research_version": "R006-002",
+      "params": {
+        "initial_core_ratio": 0.5,
+        "add_budget_enabled": 0
+      }
+    }
+  ]
+}
