@@ -6,6 +6,10 @@
 - C40 开启 W2 后，连续 BLESS 从 −81.09 U 改善到 −48.70 U，少亏 32.39 U。代价包括 INITfull 少赚 14.48 U、连续 PHA 少赚 10.34 U。用户接受这一取舍。连续 BLESS 仍有较大损失。
 - 22 段行情均已用于研发，分组有重叠。结论限于维持现状，未作独立验证。22 份基线与 264 份实验报告在研究工作树 output/backtests 本地保留，按下方索引复核。没有待选版本。
 
+## Quantum 精选归档
+
+[74 份报告及本地内容摘要](archive.csv) 存于 Quantum 的 backtests/<run_id>.zip。C40 在全部 22 段各保留 W2 开关两版。history-INITfull、history-N4（PHA）和 continuous-BLESS 额外保留其余五档的开关对照。按 ID 核对上传结果，远端 ZIP 大小匹配，未下载回读。恢复时使用 download 或 verify 与清单中的 SHA-256 比较。剩余 212 份仅保留本地。
+
 ## I001 起始保护比例
 
 人机共同研究。原先共同看好 C10。沿用 [R004 课题动机](../R004-vlow-w2/follow-up.md) 与 [R005 样本](../R005-vlow-double-v/README.md)，仅离线研究。
