@@ -24,13 +24,17 @@
 
 [I012 方案一](I012.md) 当时采用 Q1，B20 保留为原版对照。用 [I012 计划](I012-plan.json) 的 Q1 参数，方案三暂缓。
 
-继续使用现有工作树 `TDealBot/research/vlow_tail` 和 `ResearchNotes/R004-vlow-w2`。先看 [I010 与 I011 结论](README.md)、[逐信号结果](audit-evaluated.csv) 和 [分组表](audit-summary.csv)。
+## I010–I011 历史实验与恢复
+
+以下 B20、B16 配置和 182 份报告仅用于复核早期实验。正式版与 Q1W 的 44 份报告见 [I025 归档清单](I025-archive.csv)。
+
+继续使用现有工作树 `TDealBot/research/vlow_tail` 和 `ResearchNotes/R004-vlow-w2`。参阅 [I010 与 I011 结论](README.md)、[逐信号结果](audit-evaluated.csv) 和 [分组表](audit-summary.csv)。
 
 历史对照为 B20 与 B16。20% 和 16% 是首仓允许亏损占单方向满仓保证金的上限，超额按预算缩量。全局 VLow 距离上限 12%。小鱼尾减仓或四滑窗跌破触发后，按 4% 保护整轮，Q1 允许按 I012 条件解除并在下一次风险时重启。
 
 I011 每次只放行一个受限信号。101 个完全错过信号中有 88 个可比较已平轮，35 个达标，集中在 10 轮，只有 2 个在最近风险后出现正式升级。不要把同轮各次放行收益相加。I012 已另测资格解除。后续可在新独立行情上验证四滑窗后反复受限且原仓风险已回到预算内的场景。
 
-## 完整报告范围
+### I010–I011 完整报告范围
 
 [清单](I011-archive.csv) 每行对应 Quantum 的一个 backtests/<run_id>.zip。sha256 为归档工具按固定顺序计算的六文件内容摘要，market_sha256 为批次记录的行情摘要。早期筛选保留研究记录、计划和结果表，原始报告本次仅选 I010 和 I011。
 
@@ -40,7 +44,7 @@ I011 每次只放行一个受限信号。101 个完全错过信号中有 88 个�
 | audit 等价诊断 | 17 | R004-006 | 17cc68768b382dc6db7482dc3d1b940138274d0e |
 | pass 单次放行 | 131 | R004-006 | 17cc68768b382dc6db7482dc3d1b940138274d0e |
 
-## 恢复与复核
+### I010–I011 恢复与复核
 
 同机已有完整报告可跳过下载。换机按 master 的 `tools/research/archive/README.md` 配置本机 Quantum 凭据。在 `TDealBot/master` 执行下列 PowerShell。只查一个机会时可先按 run_id 筛选清单。全量复核需完整下载。
 
