@@ -31,7 +31,7 @@
 - BLESS 拦掉 0.3864 档后，21:10 小鱼尾减仓减少，21:11 以 0.017585 新高 V 加仓 0.5 档，原成交价 0.017495。该轮从 +0.8421 变为 -1.8436 U，整段最大回撤 67.57% 升至 68.74%。
 - 3 单独影响两次新颈线。SYN 跨轮，打损收回后 6 分钟由新高 V 接替。ETH 同分钟滑窗以较小金额接替，该轮期末未平。均未改善。
 
-[逐次运行](I001-runs.csv) · [重复成交](I001-repeats.csv) · [净额变化轮次](I001-rounds.csv)。原件仅本机研究树 output/backtests。复核在该树执行，先从对应提交构建 bin/r005.exe，再用本目录 [run.py](run.py) 调用 I025 三组样本和 [模板](I001-template.json)，最后用 [check.py](check.py) 对照。输出索引在 output/r005-i001，重跑用空输出目录。脚本中的一致性断言针对本批样本。全量 Go 测试和 vet 通过。未改正式策略。
+[逐次运行](I001-runs.csv) · [重复成交](I001-repeats.csv) · [净额变化轮次](I001-rounds.csv)。全部原件保留在本机研究树 output/backtests，另有 [10 份关键报告](I001-archive.csv) 已归档 Quantum。复核在该树执行，先从对应提交构建 bin/r005.exe，再用本目录 [run.py](run.py) 调用 I025 三组样本和 [模板](I001-template.json)，最后用 [check.py](check.py) 对照。输出索引在 output/r005-i001，重跑用空输出目录。脚本中的一致性断言针对本批样本。全量 Go 测试和 vet 通过。未改正式策略。
 
 ## [I002 · SKYAI 震荡段 VLow 归因](I002.md)
 

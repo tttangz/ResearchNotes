@@ -43,4 +43,10 @@ Bitget 永续 SKYAIUSDT，2026 年 12 月 17 日 00:00 至 19 日 00:00，北京
 
 - [I001 四版对照](README.md) 覆盖 22 段共 88 次回放，样本有重叠。方案 4、6 允许重复配对，按同左 V、同颈线 K 限制形态加仓实际成交一次。方案 6 另限颈线加仓一次。原版 56 次形态加仓中仅 3 次同结构重复，46 次颈线加仓无同结构重复。4 和 6 全程等价，未体现额外限制的必要性。淘汰 3、6，未测试的 1、2、5 不再展开。
 - [I002 原版归因](I002.md) 使用 `500417b67a8b6eb22bc1457efca5ea51`。[结构表](I002-structures.csv) 与[资格及成交明细](I002-events.csv) 可直接查阅。反比法则只做静态代入。环境指标及其交易用途仅为讨论成果，未实现、未回测。
-- 工作树 `research/vlow_tail`，研究提交 `89409694f009d3c9f15d57b081a75a8d3d53e294`，策略 `r005_vlow_double_v`，原版 `pair_mode=0`。从[运行清单](I001-runs.csv)定位本机 `output/backtests` 下的六文件原件。未上传 Quantum。正式工程的 `docs/system_todo.md` 保留未来研究入口。
+- 工作树 `research/vlow_tail`，研究提交 `89409694f009d3c9f15d57b081a75a8d3d53e294`，策略 `r005_vlow_double_v`，原版 `pair_mode=0`。从[运行清单](I001-runs.csv)定位本机 `output/backtests` 下的六文件原件。Quantum 已归档 10 份关键报告，其他 78 份仅保留本机。正式工程的 `docs/system_todo.md` 保留未来研究入口。
+
+## Quantum 精选归档 · 2026-12-23
+
+[归档清单](I001-archive.csv) 覆盖全部 5 个出现成交差异的样本，每段各保留原版和一个对照。SKYAI 用于复核震荡结构和重复加仓，INITfull、连续 BLESS 分别是方案 4 的改善与恶化案例。xSYN 和 ETH 保留方案 3 的额外限制及替代成交。方案 6 与方案 4 样本内等价，不重复上传。
+
+远端路径为 `backtests/<run_id>.zip`。10 份均为 `uploaded_size_checked`，通过 HEAD 核对远端 ZIP 字节数，未回读。SHA-256 取自本机六文件内容。恢复时从 master 用归档工具 download 到研究树 output/backtests，并对照清单摘要。仅复核 I002 时恢复 recent-SKYAI 的 mode 0 即可。
