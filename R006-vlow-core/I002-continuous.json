@@ -1,0 +1,56 @@
+{
+  "catalog": "../R004-vlow-w2/I016-samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "C40",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r006.exe",
+      "template": "I002-template.json",
+      "research_version": "R006-001",
+      "params": {
+        "initial_core_ratio": 0.4
+      }
+    },
+    {
+      "name": "C30",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r006.exe",
+      "template": "I002-template.json",
+      "research_version": "R006-001",
+      "params": {
+        "initial_core_ratio": 0.3
+      }
+    },
+    {
+      "name": "C20",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r006.exe",
+      "template": "I002-template.json",
+      "research_version": "R006-001",
+      "params": {
+        "initial_core_ratio": 0.2
+      }
+    },
+    {
+      "name": "C10",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r006.exe",
+      "template": "I002-template.json",
+      "research_version": "R006-001",
+      "params": {
+        "initial_core_ratio": 0.1
+      }
+    },
+    {
+      "name": "C0",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r006.exe",
+      "template": "I002-template.json",
+      "research_version": "R006-001",
+      "params": {
+        "initial_core_ratio": 0.0
+      }
+    }
+  ]
+}
