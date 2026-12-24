@@ -1,0 +1,171 @@
+[
+  {
+    "id": "BLESS",
+    "group": "risk",
+    "exchange": "bitget",
+    "symbol": "BLESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-24T22:00",
+    "end": "2026-12-20T21:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ]
+  },
+  {
+    "id": "INITfull",
+    "group": "trend",
+    "exchange": "bitget",
+    "symbol": "INITUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-09T19:00",
+    "end": "2026-12-21T02:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ],
+    "tags": [
+      "高波动",
+      "反转"
+    ],
+    "focus": "12-17 21:00 附近的滑窗资格"
+  },
+  {
+    "id": "xBTW",
+    "group": "trend",
+    "exchange": "bitget",
+    "symbol": "BTWUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-09T03:00",
+    "end": "2026-12-19T03:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ],
+    "tags": [
+      "阶梯上涨"
+    ]
+  },
+  {
+    "id": "RIVERext",
+    "group": "trend",
+    "exchange": "bitget",
+    "symbol": "RIVERUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-11T00:00",
+    "end": "2026-12-20T21:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ],
+    "tags": [
+      "洗盘",
+      "阴跌",
+      "反转"
+    ],
+    "focus": "12-15 17:00 附近假突破，12-18 洗盘后重新入场"
+  },
+  {
+    "id": "xSYN",
+    "group": "trend",
+    "exchange": "bitget",
+    "symbol": "SYNUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-10T16:00",
+    "end": "2026-12-18T20:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ],
+    "tags": [
+      "震荡上行"
+    ]
+  },
+  {
+    "id": "SKYAI",
+    "group": "trend",
+    "exchange": "bitget",
+    "symbol": "SKYAIUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-29T02:00",
+    "end": "2026-12-16T12:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ]
+  },
+  {
+    "id": "PHA",
+    "group": "risk",
+    "exchange": "bitget",
+    "symbol": "PHAUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-10-02T11:00",
+    "end": "2026-10-26T18:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ]
+  },
+  {
+    "id": "ERA",
+    "group": "risk",
+    "exchange": "bitget",
+    "symbol": "ERAUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-10-25T00:00",
+    "end": "2026-11-10T00:00",
+    "used_by": [
+      "R004",
+      "R006"
+    ]
+  },
+  {
+    "id": "xUSELESS",
+    "group": "risk",
+    "exchange": "bitget",
+    "symbol": "USELESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-04T12:00",
+    "end": "2026-12-15T00:00",
+    "used_by": [
+      "R003",
+      "R004",
+      "R006"
+    ],
+    "tags": [
+      "宽幅震荡",
+      "阴跌"
+    ],
+    "focus": "12-09 21:00 至 12-12 05:00 阴跌中的重复首仓"
+  },
+  {
+    "id": "ETH1H",
+    "group": "hourly",
+    "exchange": "bitget",
+    "symbol": "ETHUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "1H",
+    "start": "2026-12-08T09:00",
+    "end": "2026-12-20T21:00",
+    "used_by": [
+      "R003"
+    ]
+  }
+]
