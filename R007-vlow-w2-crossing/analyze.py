@@ -1,4 +1,4 @@
-"""Reproduce I001 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -98,7 +98,7 @@ def extract(item, number, rows, decisions):
         trades_at[trade["tick_timestamp"]+MINUTE].append(trade)
         tally[trace(trade)["phase"]] += 1
         tally[trace(trade)["key"]] += 1
-    expand = version.startswith("C")
+    expand = version.startswith(("C","P"))
     counts = Counter()
     if expand:
         for row in lines(directory, "log"):
@@ -120,10 +120,33 @@ def extract(item, number, rows, decisions):
     crossings = []
     side = 0
     direction_known = False
+    last = None
     for snap in lines(directory, "snapshot"):
         s = snap["state"]
         observed_snapshots.append((snap["tick_timestamp"], s["ema_crossings"] if window else None,
                                    s["round"]["budget_active"], s["ordinary_add_locked"], s["lower_highs_and_lows"]))
+        if params.get("budget_platform_grade"):
+            box = s["platform"]
+            start = box["Start"]
+            assert bool(start) == s["round"]["budget_active"] and not s["round"]["four_break"]
+            bar = snap["frame"]["kline"]
+            if last and last["Start"]:
+                above = last["Above"]+1 if bar["close"]>last["High"] else 0
+                ended = bar["low"]<last["Low"] or above>=3
+                assert bool(start) != ended
+                if ended:
+                    platforms[-1].update(end=clock(snap["tick_timestamp"]), reason="low" if bar["low"]<last["Low"] else "high")
+                else:
+                    assert dict(last,Above=above)==box
+            elif start:
+                assert start<=bar["timestamp"] and (last is None or start==bar["timestamp"])
+                platforms.append(dict(sample=sample["id"],version=version,observed=clock(snap["tick_timestamp"]),
+                    start_ms=start,low=box["Low"],high=box["High"],atr=box["ATR"],height=box["HeightATR"],
+                    bars=0,relaxed=0,end="",reason="open"))
+            if start:
+                platforms[-1]["bars"]+=1
+                platforms[-1]["relaxed"]+=int(box["Above"]>0)
+            last = box
         if window:
             frame = snap["frame"]
             close = frame["kline"]["close"]
@@ -176,6 +199,7 @@ def compare_copy(sample, original, copy):
     comparable = lambda r: clean(r,"run_id","strategy_name","log_timestamp")
     for a,b in zip(lines(original["directory"],"snapshot"),lines(copy["directory"],"snapshot"),strict=True):
         b["state"].pop("ema_crossings")
+        b["state"].pop("platform", None)
         assert comparable(a) == comparable(b), sample
 
 def window_metrics(sample, name, result, lower, upper):
@@ -195,6 +219,10 @@ def window_metrics(sample, name, result, lower, upper):
                 left_size=start[2], right_size=end[2])
 
 manifest = read(BATCH / "manifest.json")
+platforms = []
+if any(item["Name"]=="P2" for item in manifest):
+    HERE = HERE / "I002"
+    HERE.mkdir(exist_ok=True)
 groups = defaultdict(list)
 for n, item in enumerate(manifest, 1):
     groups[item["Sample"]["id"]].append((n, item))
@@ -232,13 +260,14 @@ for sample, entries in groups.items():
         if sample == "INITfull":
             windows.append(window_metrics(sample, variant, result, "2026-12-17T00:00", "2026-12-19T00:00"))
 
+if platforms: table("platforms.csv", platforms)
 table("runs.csv", run_rows)
 table("windows.csv", windows)
 table("decisions.csv", decision_rows)
 table("episodes.csv", segment_rows)
 table("cases.csv", case_rows)
 by_variant = {v:{r["sample"]: r for r in run_rows if r["version"]==v}
-              for v in ("OFF","Q1W","C20-3","C24-4","C48-6")}
+              for v in dict.fromkeys(r["version"] for r in run_rows if not r["version"].startswith("Copy"))}
 base = by_variant["OFF"]
 robust = []
 for version, variants in by_variant.items():

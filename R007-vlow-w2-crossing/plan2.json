@@ -1,0 +1,87 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "OFF",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "base.json",
+      "research_version": "R007-control",
+      "params": {}
+    },
+    {
+      "name": "Q1W",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "base.json",
+      "research_version": "R007-control",
+      "params": {
+        "add_budget_enabled": 1
+      }
+    },
+    {
+      "name": "CopyOFF",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "experiment2.json",
+      "research_version": "R007-002",
+      "params": {}
+    },
+    {
+      "name": "CopyQ1W",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "experiment2.json",
+      "research_version": "R007-002",
+      "params": {
+        "add_budget_enabled": 1
+      }
+    },
+    {
+      "name": "C48-6",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "experiment2.json",
+      "research_version": "R007-002",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_cross_window": 48,
+        "budget_cross_threshold": 6
+      }
+    },
+    {
+      "name": "P1",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "experiment2.json",
+      "research_version": "R007-002",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 1
+      }
+    },
+    {
+      "name": "P2",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "experiment2.json",
+      "research_version": "R007-002",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 2
+      }
+    },
+    {
+      "name": "P3",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007b.exe",
+      "template": "experiment2.json",
+      "research_version": "R007-002",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 3
+      }
+    }
+  ]
+}
