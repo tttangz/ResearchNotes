@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 / I009 / I010 / I011 / I012 / I013 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 / I009 / I010 / I011 / I012 / I013 / I014 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -236,10 +236,11 @@ half = {i["Name"] for i in manifest} == {"P4-C","P4-N","P4-N50"}
 freeze = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-F"}
 cool = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-A","P4-N50-C"}
 cost = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-C","P4-N50-CF"}
-ban = cost or cool or freeze or half or exempt or {i["Name"] for i in manifest} == {"P4-B","P4-C"}
+conditional = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-A","P4-N50-B","P4-N50-F"}
+ban = conditional or cost or cool or freeze or half or exempt or {i["Name"] for i in manifest} == {"P4-B","P4-C"}
 if ban:
-    HERE = HERE / ("I013" if cost else "I012" if cool else "I011" if freeze else "I010" if half else "I009" if exempt else "I008")
-reference = "P4-N50" if cost or cool or freeze else "P4-C" if half or exempt else "P4-B" if ban else "P4" if compensation else "W2" if direct else "OFF"
+    HERE = HERE / ("I014" if conditional else "I013" if cost else "I012" if cool else "I011" if freeze else "I010" if half else "I009" if exempt else "I008")
+reference = "P4-N50" if conditional or cost or cool or freeze else "P4-C" if half or exempt else "P4-B" if ban else "P4" if compensation else "W2" if direct else "OFF"
 if compensation:
     HERE = HERE / ("I007" if BATCH.name == "r007-i007" else "I006" if direct_add else "I005")
 sources = [(BATCH, manifest)]
@@ -279,7 +280,16 @@ for sample, entries in groups.items():
         assert w["git_commit"]==p["git_commit"]
         assert w["params"]["budget_platform_grade"]==0 and w["params"]["add_budget_enabled"]==1
         assert dict(w["params"],budget_platform_grade=4)==p["params"]
-    if cool or cost:
+    if conditional:
+        assert set(results)=={"P4-N50","P4-N50-A","P4-N50-B","P4-N50-F"}
+        a=results["P4-N50"]["report"]
+        assert a["params"]["cooling_budget_mode"]==a["params"]["freeze_cooled_tail"]==0
+        for v,m,h in (("P4-N50-A",1,0),("P4-N50-F",0,1),("P4-N50-B",4,0)):
+            b=results[v]["report"]
+            assert a["git_commit"]==b["git_commit"] and dict(a["params"],cooling_budget_mode=m,freeze_cooled_tail=h)==b["params"]
+        for v in ("P4-N50-A","P4-N50-F"):
+            incremental.extend(episodes(sample,"B vs "+v,results[v],results["P4-N50-B"]))
+    elif cool or cost:
         variants = ("P4-N50-C","P4-N50-CF") if cost else ("P4-N50-A","P4-N50-C")
         assert set(results)=={"P4-N50",*variants}
         a=results["P4-N50"]["report"]
@@ -353,7 +363,8 @@ table("runs.csv", run_rows)
 table("windows.csv", windows)
 table("decisions.csv", decision_rows)
 table("episodes.csv", segment_rows)
-if incremental: table("vs_N.csv" if half or exempt else "vs_A.csv", incremental)
+if conditional and incremental: table("B_comparisons.csv",incremental)
+elif incremental: table("vs_N.csv" if half or exempt else "vs_A.csv", incremental)
 table("cases.csv", case_rows)
 by_variant = {v:{r["sample"]: r for r in run_rows if r["version"]==v}
               for v in dict.fromkeys(r["version"] for r in run_rows if not r["version"].startswith("Copy"))}
