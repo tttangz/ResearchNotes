@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 / I009 / I010 / I011 / I012 / I013 / I014 / I015 / I016 / I017 / I018 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 / I009 / I010 / I011 / I012 / I013 / I014 / I015 / I016 / I017 / I018 / I019 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -241,13 +241,18 @@ thresholds = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-B4","P4-N50-B8",
 modes8 = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-A8","P4-N50-B8","P4-N50-C8"}
 sharing = {i["Name"] for i in manifest} == {"P4-N50-A8plus"}
 resume = {i["Name"] for i in manifest} == {"P4-N50-B8R"}
-ban = resume or sharing or modes8 or thresholds or conditional or cost or cool or freeze or half or exempt or {i["Name"] for i in manifest} == {"P4-B","P4-C"}
+lifecycle = {i["Name"] for i in manifest} == {"P4-N50-A8plus","P4-N50-A8plusplus"}
+ban = lifecycle or resume or sharing or modes8 or thresholds or conditional or cost or cool or freeze or half or exempt or {i["Name"] for i in manifest} == {"P4-B","P4-C"}
 if ban:
-    HERE = HERE / ("I018" if resume else "I017" if sharing else "I016" if modes8 else "I015" if thresholds else "I014" if conditional else "I013" if cost else "I012" if cool else "I011" if freeze else "I010" if half else "I009" if exempt else "I008")
+    HERE = HERE / ("I019" if lifecycle else "I018" if resume else "I017" if sharing else "I016" if modes8 else "I015" if thresholds else "I014" if conditional else "I013" if cost else "I012" if cool else "I011" if freeze else "I010" if half else "I009" if exempt else "I008")
 reference = "P4-N50" if modes8 or thresholds or conditional or cost or cool or freeze else "P4-C" if half or exempt else "P4-B" if ban else "P4" if compensation else "W2" if direct else "OFF"
 if compensation:
     HERE = HERE / ("I007" if BATCH.name == "r007-i007" else "I006" if direct_add else "I005")
 sources = [(BATCH, manifest)]
+if lifecycle:
+    reference = "P4-N50-A8plus"
+    previous = BATCH.parent / "r007-i017b"
+    sources.insert(0,(previous,[dict(i,Name="I017-A8plus") for i in read(previous / "manifest.json")]))
 if resume:
     reference = "P4-N50-B8"
     for folder in ("r007-i016","r007-i017b"):
@@ -297,7 +302,12 @@ for sample, entries in groups.items():
         assert w["git_commit"]==p["git_commit"]
         assert w["params"]["budget_platform_grade"]==0 and w["params"]["add_budget_enabled"]==1
         assert dict(w["params"],budget_platform_grade=4)==p["params"]
-    if resume:
+    if lifecycle:
+        a,b,c = (results[v]["report"] for v in ("I017-A8plus",reference,"P4-N50-A8plusplus"))
+        assert a["params"] == b["params"]
+        assert b["git_commit"] == c["git_commit"]
+        assert dict(b["params"],cooling_budget_mode=7)==c["params"]
+    elif resume:
         a,b,c = (results["P4-N50-"+v] for v in ("A8plus","B8","B8R"))
         assert b["report"]["params"]["cooling_freeze_ratio"] == .08
         assert dict(b["report"]["params"],cooling_budget_mode=6) == c["report"]["params"]
@@ -408,7 +418,7 @@ if platforms: table("platforms.csv", platforms)
 table("runs.csv", run_rows)
 table("windows.csv", windows)
 table("decisions.csv", decision_rows)
-table("episodes.csv", segment_rows)
+if segment_rows or not lifecycle: table("episodes.csv", segment_rows)
 if resume and incremental: table("vs_A8plus.csv",incremental)
 elif (sharing or modes8) and incremental: table("vs_B8.csv",incremental)
 elif thresholds and incremental: table("budget_comparisons.csv",incremental)
