@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -128,7 +128,7 @@ def extract(item, number, rows, decisions):
         if version=="W2":
             assert s["round"]["budget_active"] == bool(s["round"]["four_break"] or s["round"]["reduced"])
             assert not s["platform"]["Start"]
-        if version=="P4-B":
+        if version in ("P4-B","P4-C"):
             assert not s["compensation"]["missed"]
         if params.get("budget_platform_grade"):
             box = s["platform"]
@@ -231,7 +231,10 @@ direct = {i["Name"] for i in manifest} == {"P4","W2"}
 incremental = []
 direct_add = {i["Name"] for i in manifest} == {"P4","P4-A","P4-B"}
 compensation = direct_add or {i["Name"] for i in manifest} == {"P4","P4-A"}
-reference = "P4" if compensation else "W2" if direct else "OFF"
+ban = {i["Name"] for i in manifest} == {"P4-B","P4-C"}
+if ban:
+    HERE = HERE / "I008"
+reference = "P4-B" if ban else "P4" if compensation else "W2" if direct else "OFF"
 if compensation:
     HERE = HERE / ("I007" if BATCH.name == "r007-i007" else "I006" if direct_add else "I005")
 sources = [(BATCH, manifest)]
@@ -256,7 +259,7 @@ cases = {
     "RIVERext": ["12-18T15:54", "12-18T21:16", "12-18T23:15", "12-19T03:53"],
     "PHA": ["10-04T08:01"],
 }
-if direct or compensation:
+if direct or compensation or ban:
     cases["PHA"]=["10-04T02:06","10-04T08:01","10-04T08:17","10-04T10:50","10-04T13:41","10-04T20:49"]
 for sample, entries in groups.items():
     results = {i["Name"]:extract(i,n,run_rows,decision_rows) for n,i in entries}
@@ -271,6 +274,11 @@ for sample, entries in groups.items():
         assert w["git_commit"]==p["git_commit"]
         assert w["params"]["budget_platform_grade"]==0 and w["params"]["add_budget_enabled"]==1
         assert dict(w["params"],budget_platform_grade=4)==p["params"]
+    if ban:
+        assert set(results)=={"P4-B","P4-C"}
+        b,c=(results[v]["report"] for v in ("P4-B","P4-C"))
+        assert b["git_commit"]==c["git_commit"] and b["params"]["platform_compensation"]==2
+        assert dict(b["params"],platform_compensation=3)==c["params"]
     if compensation:
         assert set(results)==({"P4","P4-A","P4-B"} if direct_add else {"P4","P4-A"})
         p,q = (results[v]["report"] for v in ("P4","P4-A"))
@@ -282,7 +290,7 @@ for sample, entries in groups.items():
         assert b["git_commit"]==p["git_commit"]
         assert dict(p["params"],platform_compensation=2)==b["params"]
         incremental.extend(episodes(sample,"P4-B",results["P4-A"],results["P4-B"]))
-    for variant in (() if p4_only or direct or compensation else ("OFF","Q1W")):
+    for variant in (() if p4_only or direct or compensation or ban else ("OFF","Q1W")):
         compare_copy(sample, results[variant], results["Copy"+variant])
     for variant, result in results.items():
         if variant.startswith("Copy"):
@@ -334,4 +342,4 @@ for version, variants in by_variant.items():
                            max_episode_first=max_episode["first_diff"] if max_episode else "",
                            max_episode_gain=max_episode["delta"] if max_episode else 0))
 table("robustness.csv", robust)
-print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {0 if p4_only or direct or compensation else len(groups)*2} reference equivalence pairs")
+print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {0 if p4_only or direct or compensation or ban else len(groups)*2} reference equivalence pairs")
