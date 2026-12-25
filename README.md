@@ -8,4 +8,4 @@
 | [R004 VLow W2](R004-vlow-w2/README.md) | [I025 正式版复验完成](R004-vlow-w2/I025.md) | Q1W 已迁入 master，未部署。首仓预算、加仓预算和小鱼尾浮盈启动统一按一档名义金额计算。[交接文档](R004-vlow-w2/handoff.md) · [后续课题](R004-vlow-w2/follow-up.md) |
 | [R005 双 V 配对与震荡环境](R005-vlow-double-v/README.md) | [已结案 · SKYAI 与震荡环境指标](R005-vlow-double-v/handoff.md) | 维持正式版，仅保留方案 4 作为历史候选。震荡环境指标暂缓，留作震荡型策略研究线索 |
 | [R006 动态核心仓](R006-vlow-core/README.md) | 已结案 · I001–I003 | 保留 C40，W2 默认开启，沿用 Q1W 解除规则。正式策略不变 |
-| [R007 VLow W2 环境管理](R007-vlow-w2-crossing/README.md) | I006 完成 · 暂停讨论 | 直接上破加仓未胜出，保留 P4 |
+| [R007 VLow W2 环境管理](R007-vlow-w2-crossing/README.md) | I007 完成 · 暂停讨论 | 修正平台加仓资格，B 增益集中，建议保留 P4 |

@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -233,7 +233,7 @@ direct_add = {i["Name"] for i in manifest} == {"P4","P4-A","P4-B"}
 compensation = direct_add or {i["Name"] for i in manifest} == {"P4","P4-A"}
 reference = "P4" if compensation else "W2" if direct else "OFF"
 if compensation:
-    HERE = HERE / ("I006" if direct_add else "I005")
+    HERE = HERE / ("I007" if BATCH.name == "r007-i007" else "I006" if direct_add else "I005")
 sources = [(BATCH, manifest)]
 if direct:
     HERE = HERE / "I004"
