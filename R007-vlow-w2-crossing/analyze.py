@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 / I009 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -128,7 +128,7 @@ def extract(item, number, rows, decisions):
         if version=="W2":
             assert s["round"]["budget_active"] == bool(s["round"]["four_break"] or s["round"]["reduced"])
             assert not s["platform"]["Start"]
-        if version in ("P4-B","P4-C"):
+        if version in ("P4-B","P4-C","P4-D","P4-N"):
             assert not s["compensation"]["missed"]
         if params.get("budget_platform_grade"):
             box = s["platform"]
@@ -231,10 +231,11 @@ direct = {i["Name"] for i in manifest} == {"P4","W2"}
 incremental = []
 direct_add = {i["Name"] for i in manifest} == {"P4","P4-A","P4-B"}
 compensation = direct_add or {i["Name"] for i in manifest} == {"P4","P4-A"}
-ban = {i["Name"] for i in manifest} == {"P4-B","P4-C"}
+exempt = {i["Name"] for i in manifest} == {"P4-B","P4-C","P4-D","P4-N"}
+ban = exempt or {i["Name"] for i in manifest} == {"P4-B","P4-C"}
 if ban:
-    HERE = HERE / "I008"
-reference = "P4-B" if ban else "P4" if compensation else "W2" if direct else "OFF"
+    HERE = HERE / ("I009" if exempt else "I008")
+reference = "P4-C" if exempt else "P4-B" if ban else "P4" if compensation else "W2" if direct else "OFF"
 if compensation:
     HERE = HERE / ("I007" if BATCH.name == "r007-i007" else "I006" if direct_add else "I005")
 sources = [(BATCH, manifest)]
@@ -275,7 +276,15 @@ for sample, entries in groups.items():
         assert w["params"]["budget_platform_grade"]==0 and w["params"]["add_budget_enabled"]==1
         assert dict(w["params"],budget_platform_grade=4)==p["params"]
     if ban:
-        assert set(results)=={"P4-B","P4-C"}
+        if exempt:
+            assert set(results)=={"P4-B","P4-C","P4-D","P4-N"}
+            for v,mode in (("P4-D",4),("P4-N",5)):
+                base,test=results["P4-C"]["report"],results[v]["report"]
+                assert base["git_commit"]==test["git_commit"]
+                assert dict(base["params"],platform_compensation=mode)==test["params"]
+            incremental.extend(episodes(sample,"P4-D",results["P4-N"],results["P4-D"]))
+        else:
+            assert set(results)=={"P4-B","P4-C"}
         b,c=(results[v]["report"] for v in ("P4-B","P4-C"))
         assert b["git_commit"]==c["git_commit"] and b["params"]["platform_compensation"]==2
         assert dict(b["params"],platform_compensation=3)==c["params"]
@@ -318,7 +327,7 @@ table("runs.csv", run_rows)
 table("windows.csv", windows)
 table("decisions.csv", decision_rows)
 table("episodes.csv", segment_rows)
-if incremental: table("vs_A.csv", incremental)
+if incremental: table("vs_N.csv" if exempt else "vs_A.csv", incremental)
 table("cases.csv", case_rows)
 by_variant = {v:{r["sample"]: r for r in run_rows if r["version"]==v}
               for v in dict.fromkeys(r["version"] for r in run_rows if not r["version"].startswith("Copy"))}
