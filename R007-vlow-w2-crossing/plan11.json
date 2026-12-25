@@ -1,0 +1,32 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "P4-N50",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007k.exe",
+      "template": "experiment11.json",
+      "research_version": "R007-011",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 6,
+        "freeze_cooled_tail": 0
+      }
+    },
+    {
+      "name": "P4-N50-F",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007k.exe",
+      "template": "experiment11.json",
+      "research_version": "R007-011",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 6,
+        "freeze_cooled_tail": 1
+      }
+    }
+  ]
+}
