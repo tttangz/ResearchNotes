@@ -1,0 +1,17 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "P4",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007c.exe",
+      "template": "experiment3.json",
+      "research_version": "R007-003",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4
+      }
+    }
+  ]
+}

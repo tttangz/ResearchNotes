@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -67,7 +67,7 @@ def digest(parts):
     return hashlib.sha256(json.dumps(parts, separators=(",", ":")).encode()).hexdigest()
 
 def extract(item, number, rows, decisions):
-    outcome = read(BATCH / f"{number:04d}" / "result.json")
+    outcome = read(number / "result.json")
     assert outcome["status"] == "succeeded", outcome
     directory = Path(outcome["result_dir"])
     report = read(directory / "backtest.report.json")
@@ -220,12 +220,21 @@ def window_metrics(sample, name, result, lower, upper):
 
 manifest = read(BATCH / "manifest.json")
 platforms = []
-if any(item["Name"]=="P2" for item in manifest):
-    HERE = HERE / "I002"
-    HERE.mkdir(exist_ok=True)
 groups = defaultdict(list)
-for n, item in enumerate(manifest, 1):
-    groups[item["Sample"]["id"]].append((n, item))
+p4_only = {i["Name"] for i in manifest} == {"P4"}
+sources = [(BATCH, manifest)]
+if p4_only:
+    previous = BATCH.parent / "r007-i002"
+    sources.insert(0, (previous, read(previous / "manifest.json")))
+    HERE = HERE / "I003"
+elif any(item["Name"]=="P2" for item in manifest):
+    HERE = HERE / "I002"
+HERE.mkdir(exist_ok=True)
+for root, entries in sources:
+    for n, item in enumerate(entries, 1):
+        if p4_only and item["Name"] not in ("OFF","P4"):
+            continue
+        groups[item["Sample"]["id"]].append((root / f"{n:04d}", item))
 run_rows, windows, decision_rows, segment_rows, case_rows = [], [], [], [], []
 cases = {
     "BLESS": ["11-25T23:20", "11-26T03:25", "11-26T04:00", "11-26T05:18", "11-26T08:16", "11-26T14:31"],
@@ -237,7 +246,10 @@ for sample, entries in groups.items():
     results = {i["Name"]:extract(i,n,run_rows,decision_rows) for n,i in entries}
     assert len({(r["market"], r["report"]["warmup_start_ms"], json.dumps(r["report"]["assumptions"])) for r in results.values()}) == 1
     assert len({i["Coverage"]["Hash"] for n,i in entries}) == 1
-    for variant in ("OFF","Q1W"):
+    if p4_only:
+        assert set(results)=={"OFF","P4"}
+        assert results["P4"]["report"]["params"]["budget_platform_grade"]==4
+    for variant in (() if p4_only else ("OFF","Q1W")):
         compare_copy(sample, results[variant], results["Copy"+variant])
     for variant, result in results.items():
         if variant.startswith("Copy"):
@@ -288,4 +300,4 @@ for version, variants in by_variant.items():
                            max_episode_first=max_episode["first_diff"] if max_episode else "",
                            max_episode_gain=max_episode["delta"] if max_episode else 0))
 table("robustness.csv", robust)
-print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {len(groups)*2} reference equivalence pairs")
+print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {0 if p4_only else len(groups)*2} reference equivalence pairs")
