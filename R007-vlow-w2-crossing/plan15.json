@@ -1,0 +1,66 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "P4-N50",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007o.exe",
+      "template": "experiment15.json",
+      "research_version": "R007-015",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 6,
+        "freeze_cooled_tail": 0,
+        "cooling_budget_mode": 0,
+        "cooling_freeze_ratio": 0.04
+      }
+    },
+    {
+      "name": "P4-N50-B4",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007o.exe",
+      "template": "experiment15.json",
+      "research_version": "R007-015",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 6,
+        "freeze_cooled_tail": 0,
+        "cooling_budget_mode": 4,
+        "cooling_freeze_ratio": 0.04
+      }
+    },
+    {
+      "name": "P4-N50-B8",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007o.exe",
+      "template": "experiment15.json",
+      "research_version": "R007-015",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 6,
+        "freeze_cooled_tail": 0,
+        "cooling_budget_mode": 4,
+        "cooling_freeze_ratio": 0.08
+      }
+    },
+    {
+      "name": "P4-N50-B10",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007o.exe",
+      "template": "experiment15.json",
+      "research_version": "R007-015",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 6,
+        "freeze_cooled_tail": 0,
+        "cooling_budget_mode": 4,
+        "cooling_freeze_ratio": 0.1
+      }
+    }
+  ]
+}
