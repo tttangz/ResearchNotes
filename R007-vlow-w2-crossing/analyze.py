@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -98,7 +98,7 @@ def extract(item, number, rows, decisions):
         trades_at[trade["tick_timestamp"]+MINUTE].append(trade)
         tally[trace(trade)["phase"]] += 1
         tally[trace(trade)["key"]] += 1
-    expand = version.startswith(("C","P"))
+    expand = version.startswith(("C","P")) or version=="W2"
     counts = Counter()
     if expand:
         for row in lines(directory, "log"):
@@ -125,6 +125,9 @@ def extract(item, number, rows, decisions):
         s = snap["state"]
         observed_snapshots.append((snap["tick_timestamp"], s["ema_crossings"] if window else None,
                                    s["round"]["budget_active"], s["ordinary_add_locked"], s["lower_highs_and_lows"]))
+        if version=="W2":
+            assert s["round"]["budget_active"] == bool(s["round"]["four_break"] or s["round"]["reduced"])
+            assert not s["platform"]["Start"]
         if params.get("budget_platform_grade"):
             box = s["platform"]
             start = box["Start"]
@@ -222,7 +225,11 @@ manifest = read(BATCH / "manifest.json")
 platforms = []
 groups = defaultdict(list)
 p4_only = {i["Name"] for i in manifest} == {"P4"}
+direct = {i["Name"] for i in manifest} == {"P4","W2"}
+reference = "W2" if direct else "OFF"
 sources = [(BATCH, manifest)]
+if direct:
+    HERE = HERE / "I004"
 if p4_only:
     previous = BATCH.parent / "r007-i002"
     sources.insert(0, (previous, read(previous / "manifest.json")))
@@ -242,6 +249,8 @@ cases = {
     "RIVERext": ["12-18T15:54", "12-18T21:16", "12-18T23:15", "12-19T03:53"],
     "PHA": ["10-04T08:01"],
 }
+if direct:
+    cases["PHA"]=["10-04T02:06","10-04T08:01","10-04T08:17","10-04T10:50","10-04T13:41","10-04T20:49"]
 for sample, entries in groups.items():
     results = {i["Name"]:extract(i,n,run_rows,decision_rows) for n,i in entries}
     assert len({(r["market"], r["report"]["warmup_start_ms"], json.dumps(r["report"]["assumptions"])) for r in results.values()}) == 1
@@ -249,12 +258,18 @@ for sample, entries in groups.items():
     if p4_only:
         assert set(results)=={"OFF","P4"}
         assert results["P4"]["report"]["params"]["budget_platform_grade"]==4
-    for variant in (() if p4_only else ("OFF","Q1W")):
+    if direct:
+        assert set(results)=={"W2","P4"}
+        w,p = (results[v]["report"] for v in ("W2","P4"))
+        assert w["git_commit"]==p["git_commit"]
+        assert w["params"]["budget_platform_grade"]==0 and w["params"]["add_budget_enabled"]==1
+        assert dict(w["params"],budget_platform_grade=4)==p["params"]
+    for variant in (() if p4_only or direct else ("OFF","Q1W")):
         compare_copy(sample, results[variant], results["Copy"+variant])
     for variant, result in results.items():
         if variant.startswith("Copy"):
             continue
-        segment_rows.extend(episodes(sample, variant, results["OFF"], result))
+        segment_rows.extend(episodes(sample, variant, results[reference], result))
         sample_points = result["snapshots"]
         snap_times = [p[0] for p in sample_points]
         for clock_text in cases.get(sample, ()):
@@ -280,10 +295,10 @@ table("episodes.csv", segment_rows)
 table("cases.csv", case_rows)
 by_variant = {v:{r["sample"]: r for r in run_rows if r["version"]==v}
               for v in dict.fromkeys(r["version"] for r in run_rows if not r["version"].startswith("Copy"))}
-base = by_variant["OFF"]
+base = by_variant[reference]
 robust = []
 for version, variants in by_variant.items():
-    if version == "OFF":
+    if version == reference:
         continue
     parts = {id:s["net"] - base[id]["net"] for id,s in variants.items() if base[id]["group"] != "hourly"}
     total = sum(parts.values())
@@ -300,4 +315,4 @@ for version, variants in by_variant.items():
                            max_episode_first=max_episode["first_diff"] if max_episode else "",
                            max_episode_gain=max_episode["delta"] if max_episode else 0))
 table("robustness.csv", robust)
-print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {0 if p4_only else len(groups)*2} reference equivalence pairs")
+print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {0 if p4_only or direct else len(groups)*2} reference equivalence pairs")
