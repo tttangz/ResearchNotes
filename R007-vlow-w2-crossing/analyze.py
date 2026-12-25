@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 / I009 / I010 / I011 / I012 / I013 / I014 / I015 / I016 / I017 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 / I005 / I006 / I007 / I008 / I009 / I010 / I011 / I012 / I013 / I014 / I015 / I016 / I017 / I018 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -240,13 +240,19 @@ conditional = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-A","P4-N50-B","
 thresholds = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-B4","P4-N50-B8","P4-N50-B10"}
 modes8 = {i["Name"] for i in manifest} == {"P4-N50","P4-N50-A8","P4-N50-B8","P4-N50-C8"}
 sharing = {i["Name"] for i in manifest} == {"P4-N50-A8plus"}
-ban = sharing or modes8 or thresholds or conditional or cost or cool or freeze or half or exempt or {i["Name"] for i in manifest} == {"P4-B","P4-C"}
+resume = {i["Name"] for i in manifest} == {"P4-N50-B8R"}
+ban = resume or sharing or modes8 or thresholds or conditional or cost or cool or freeze or half or exempt or {i["Name"] for i in manifest} == {"P4-B","P4-C"}
 if ban:
-    HERE = HERE / ("I017" if sharing else "I016" if modes8 else "I015" if thresholds else "I014" if conditional else "I013" if cost else "I012" if cool else "I011" if freeze else "I010" if half else "I009" if exempt else "I008")
+    HERE = HERE / ("I018" if resume else "I017" if sharing else "I016" if modes8 else "I015" if thresholds else "I014" if conditional else "I013" if cost else "I012" if cool else "I011" if freeze else "I010" if half else "I009" if exempt else "I008")
 reference = "P4-N50" if modes8 or thresholds or conditional or cost or cool or freeze else "P4-C" if half or exempt else "P4-B" if ban else "P4" if compensation else "W2" if direct else "OFF"
 if compensation:
     HERE = HERE / ("I007" if BATCH.name == "r007-i007" else "I006" if direct_add else "I005")
 sources = [(BATCH, manifest)]
+if resume:
+    reference = "P4-N50-B8"
+    for folder in ("r007-i016","r007-i017b"):
+        previous = BATCH.parent / folder
+        sources.insert(0,(previous,read(previous / "manifest.json")))
 if sharing:
     reference = "P4-N50-A8"
     previous = BATCH.parent / "r007-i016"
@@ -262,6 +268,8 @@ elif any(item["Name"]=="P2" for item in manifest):
 HERE.mkdir(exist_ok=True)
 for root, entries in sources:
     for n, item in enumerate(entries, 1):
+        if resume and root != BATCH and item["Name"] not in (reference,"P4-N50-A8plus"):
+            continue
         if sharing and root != BATCH and item["Name"] not in (reference,"P4-N50-B8"):
             continue
         if p4_only and item["Name"] not in ("OFF","P4"):
@@ -289,7 +297,12 @@ for sample, entries in groups.items():
         assert w["git_commit"]==p["git_commit"]
         assert w["params"]["budget_platform_grade"]==0 and w["params"]["add_budget_enabled"]==1
         assert dict(w["params"],budget_platform_grade=4)==p["params"]
-    if sharing:
+    if resume:
+        a,b,c = (results["P4-N50-"+v] for v in ("A8plus","B8","B8R"))
+        assert b["report"]["params"]["cooling_freeze_ratio"] == .08
+        assert dict(b["report"]["params"],cooling_budget_mode=6) == c["report"]["params"]
+        incremental.extend(episodes(sample,"B8R vs A8+",a,c))
+    elif sharing:
         a,b,c = (results["P4-N50-"+v] for v in ("A8","B8","A8plus"))
         assert a["report"]["params"]["cooling_freeze_ratio"] == .08
         assert dict(a["report"]["params"],cooling_budget_mode=5) == c["report"]["params"]
@@ -396,7 +409,8 @@ table("runs.csv", run_rows)
 table("windows.csv", windows)
 table("decisions.csv", decision_rows)
 table("episodes.csv", segment_rows)
-if (sharing or modes8) and incremental: table("vs_B8.csv",incremental)
+if resume and incremental: table("vs_A8plus.csv",incremental)
+elif (sharing or modes8) and incremental: table("vs_B8.csv",incremental)
 elif thresholds and incremental: table("budget_comparisons.csv",incremental)
 elif conditional and incremental: table("B_comparisons.csv",incremental)
 elif incremental: table("vs_N.csv" if half or exempt else "vs_A.csv", incremental)

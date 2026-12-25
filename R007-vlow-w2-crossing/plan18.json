@@ -1,0 +1,21 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "P4-N50-B8R",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007r.exe",
+      "template": "experiment18.json",
+      "research_version": "R007-018",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 6,
+        "freeze_cooled_tail": 0,
+        "cooling_budget_mode": 6,
+        "cooling_freeze_ratio": 0.08
+      }
+    }
+  ]
+}
