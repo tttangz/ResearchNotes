@@ -1,0 +1,42 @@
+{
+  "catalog": "samples.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "P4",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007f.exe",
+      "template": "experiment6.json",
+      "research_version": "R007-006",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 0
+      }
+    },
+    {
+      "name": "P4-A",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007f.exe",
+      "template": "experiment6.json",
+      "research_version": "R007-006",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 1
+      }
+    },
+    {
+      "name": "P4-B",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/r007f.exe",
+      "template": "experiment6.json",
+      "research_version": "R007-006",
+      "params": {
+        "add_budget_enabled": 1,
+        "budget_platform_grade": 4,
+        "platform_compensation": 2
+      }
+    }
+  ]
+}
