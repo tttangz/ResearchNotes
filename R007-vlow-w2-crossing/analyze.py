@@ -1,4 +1,4 @@
-"""Reproduce I001 / I002 / I003 / I004 comparisons from the batch outcomes and Go reports."""
+"""Reproduce I001 / I002 / I003 / I004 / I005 comparisons from the batch outcomes and Go reports."""
 from bisect import bisect_right
 import csv
 import hashlib
@@ -226,7 +226,10 @@ platforms = []
 groups = defaultdict(list)
 p4_only = {i["Name"] for i in manifest} == {"P4"}
 direct = {i["Name"] for i in manifest} == {"P4","W2"}
-reference = "W2" if direct else "OFF"
+compensation = {i["Name"] for i in manifest} == {"P4","P4-A"}
+reference = "P4" if compensation else "W2" if direct else "OFF"
+if compensation:
+    HERE = HERE / "I005"
 sources = [(BATCH, manifest)]
 if direct:
     HERE = HERE / "I004"
@@ -249,7 +252,7 @@ cases = {
     "RIVERext": ["12-18T15:54", "12-18T21:16", "12-18T23:15", "12-19T03:53"],
     "PHA": ["10-04T08:01"],
 }
-if direct:
+if direct or compensation:
     cases["PHA"]=["10-04T02:06","10-04T08:01","10-04T08:17","10-04T10:50","10-04T13:41","10-04T20:49"]
 for sample, entries in groups.items():
     results = {i["Name"]:extract(i,n,run_rows,decision_rows) for n,i in entries}
@@ -264,7 +267,13 @@ for sample, entries in groups.items():
         assert w["git_commit"]==p["git_commit"]
         assert w["params"]["budget_platform_grade"]==0 and w["params"]["add_budget_enabled"]==1
         assert dict(w["params"],budget_platform_grade=4)==p["params"]
-    for variant in (() if p4_only or direct else ("OFF","Q1W")):
+    if compensation:
+        assert set(results)=={"P4","P4-A"}
+        p,q = (results[v]["report"] for v in ("P4","P4-A"))
+        assert p["git_commit"]==q["git_commit"]
+        assert p["params"]["platform_compensation"]==0
+        assert dict(p["params"],platform_compensation=1)==q["params"]
+    for variant in (() if p4_only or direct or compensation else ("OFF","Q1W")):
         compare_copy(sample, results[variant], results["Copy"+variant])
     for variant, result in results.items():
         if variant.startswith("Copy"):
@@ -315,4 +324,4 @@ for version, variants in by_variant.items():
                            max_episode_first=max_episode["first_diff"] if max_episode else "",
                            max_episode_gain=max_episode["delta"] if max_episode else 0))
 table("robustness.csv", robust)
-print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {0 if p4_only or direct else len(groups)*2} reference equivalence pairs")
+print(f"{len(run_rows)} runs, {len(decision_rows)} W2 decisions, {len(segment_rows)} segments, {0 if p4_only or direct or compensation else len(groups)*2} reference equivalence pairs")
