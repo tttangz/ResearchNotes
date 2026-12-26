@@ -12,3 +12,4 @@
 | [R008 动态滑窗](R008-vlow-window/README.md) | 已结案 · I001–I003 | 用户确认维持正式基准，首仓与加仓的动态滑窗上限均为 10 根 |
 | [R009 VHigh 镜像消融](R009-vhigh-mirror/README.md) | 已结案 · I007 | master 187a8cd 已采用 C 独占、不限退热 R2 半档，15 币复验一致，后续仅研究利润安全垫和小鱼尾仓位阈值 |
 | [R010 小鱼尾回吐](R010-vhigh-giveback/README.md) | I002 已汇总 27 组 | Heavy 仅重仓收紧，3～5 档线性过渡，最大收紧 25%。未改正式版 |
+| [R011 VLow 重仓回吐](R011-vlow-giveback/README.md) | I001 已对照 | Heavy 少赚 58.90 U，组合回撤下降 0.06 个百分点，维持正式版 |
