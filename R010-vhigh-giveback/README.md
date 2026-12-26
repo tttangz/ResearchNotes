@@ -1,6 +1,12 @@
 # R010 小鱼尾回吐比例
 
-## 当前研究基准
+## 已结案 · 正式采用
+
+用户选定 Heavy 3/5/25%，本地 master 40029f4 固定实现，未增加参数或研究开关。未推送、未部署。go vet ./... 与 go test ./... 通过。15 币正式版 VHigh-013 对比 I001 Heavy，统一策略名后成交、轮次、分钟权益逐字节一致。1062 次成交，净额 −15.1467 U，最大权益回撤 19.1794%。仅验证历史样本迁移一致性，未做样本外验证。
+
+[验收索引](acceptance.csv) · [复验脚本](acceptance.py)。在 VHigh 研究目录以 .tmp/experiments/r010/check 为验收区，创建 master 子工作树检出 40029f4，构建 go build -o ../verify.exe ./cmd/backtest。使用空的验收区或新目录避免复用旧结果。从 VHigh 研究根运行脚本，使用原始作业、独立行情副本和正式默认参数。验收后临时工作树已移除，原始输出在 check/accepted-output/backtests。跨方向复验见 [R011](../R011-vlow-giveback/README.md)。
+
+## I001 当时的研究基准
 
 用户选定 Heavy（5ae2f8e，VHigh-011，giveback_mode=2）。后续研究对照用 Heavy，原 Base 仍代表正式版。实时总仓位超过 3 档开始线性收紧，达到 5 档后回吐系数固定 0.75，极热临时线不变。暂不调参，未正式采用。
 
