@@ -2,7 +2,7 @@
 
 ## Quantum 归档
 
-共 45 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。未入选的运行保留本地，Git 保存汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
+共 45 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。旧工作树已清理，原始报告按清单从 Quantum 恢复，Git 保留汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
 
 ## 已结案 · 维持原版
 
@@ -16,7 +16,7 @@ I001 检验 R010 Heavy 是否同样适用于做多。仅在 research/vlow_tail �
 
 VLow-094 be2a3ce。正式版净收益 +851.32 U，最大权益回撤 5.0865%。Heavy +792.41 U，5.0270%。按未取整值少赚 58.90 U，回撤下降 0.0595 个百分点。6 币改善，7 币持平，EIGEN 和 RIVER 分别减少 38.48 和 26.77 U。样本与 R010 相同，不能证实跨方向普适性，维持正式版。未改 master 或 VHigh。go vet ./... 和 go test ./... 通过。
 
-[汇总](summary.csv) · [分币与运行索引](runs.csv)。在 VLow 研究工作树构建 go build -o bin/vlow094.exe ./cmd/backtest。使用独立 .tmp/experiments/r011/data 行情副本及 inputs.json，依次运行 run.py、compare.py。30 次运行均核对 R010 分钟行情指纹与 VLow 正式默认参数。组合初始权益 1500 U。
+[汇总](summary.csv) · [分币与运行索引](runs.csv)。在 VLow 研究工作树构建 go build -o bin/vlow094.exe ./cmd/backtest。使用[正式行情库](../quantum-r009-r011.md#bitget-行情来源)及 inputs.json，依次运行 run.py、compare.py。30 次运行均核对 R010 分钟行情指纹与 VLow 正式默认参数。组合初始权益 1500 U。
 
 ## I002 提前减仓归因
 

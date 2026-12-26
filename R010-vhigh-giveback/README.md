@@ -2,13 +2,13 @@
 
 ## Quantum 归档
 
-共 66 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。未入选的运行保留本地，Git 保存汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
+共 66 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。旧工作树已清理，原始报告按清单从 Quantum 恢复，Git 保留汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
 
 ## 已结案 · 正式采用
 
 用户选定 Heavy 3/5/25%，本地 master 40029f4 固定实现，未增加参数或研究开关。未部署。go vet ./... 与 go test ./... 通过。15 币正式版 VHigh-013 对比 I001 Heavy，统一策略名后成交、轮次、分钟权益逐字节一致。1062 次成交，净额 −15.1467 U，最大权益回撤 19.1794%。仅验证历史样本迁移一致性，未做样本外验证。
 
-[验收索引](acceptance.csv) · [复验脚本](acceptance.py)。在 VHigh 研究目录以 .tmp/experiments/r010/check 为验收区，创建 master 子工作树检出 40029f4，构建 go build -o ../verify.exe ./cmd/backtest。使用空的验收区或新目录避免复用旧结果。从 VHigh 研究根运行脚本，使用原始作业、独立行情副本和正式默认参数。验收后临时工作树已移除，原始输出在 check/accepted-output/backtests。跨方向复验见 [R011](../R011-vlow-giveback/README.md)。
+[验收索引](acceptance.csv) · [复验脚本](acceptance.py)。在 VHigh 研究目录以 .tmp/experiments/r010/check 为验收区，创建 master 子工作树检出 40029f4，构建 go build -o ../verify.exe ./cmd/backtest。使用空的验收区或新目录避免复用旧结果。从 VHigh 研究根运行脚本，使用原始作业、[正式行情库](../quantum-r009-r011.md#bitget-行情来源)和正式默认参数。验收区已清理，复验需另行准备两侧对照报告和作业输入。跨方向复验见 [R011](../R011-vlow-giveback/README.md)。
 
 ## I001 当时的研究基准
 

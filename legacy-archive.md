@@ -27,4 +27,4 @@ git fetch origin 'refs/tags/archive/legacy-*:refs/tags/archive/legacy-*'
 git worktree add --detach ../research/review-R003 archive/legacy-r003-cli
 ~~~
 
-研究数据和代码分开恢复。R009～R011 的 222 份远端回测见[Quantum 清单](quantum-r009-r011.md)。清单描述归档时点，本机后续已清理这些副本及 813 份未归档中间结果；后者仅能依据研究方提交的输入和脚本重跑。36 份早期对照保留在原 VHigh 工作树。
+研究数据和代码分开恢复。R009～R011 的 222 份远端回测见[Quantum 清单](quantum-r009-r011.md)。清单描述归档时点，本机后续已清理这些副本及 813 份未归档中间结果；后者仅能依据研究方提交的输入和脚本重跑。36 份早期对照的本地副本也已随旧工作树清理。

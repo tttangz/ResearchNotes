@@ -4,7 +4,9 @@ n=Path(__file__).resolve().parent
 tmp=Path('.tmp/experiments/r010/check').resolve()
 root=tmp/'master'
 assert subprocess.check_output(['git','rev-parse','HEAD'],cwd=root).decode().startswith('40029f4')
-(root/'config/backtest.local.json').write_text(json.dumps(dict(market_data_dir=str((tmp.parent.parent/'r009/data').resolve()))))
+market=Path(json.loads(Path('config/backtest.local.json').read_bytes())['market_data_dir'])
+if not market.is_absolute() or not (market/'market-bitget.db').is_file():raise ValueError('请检查工作树行情配置')
+(root/'config/backtest.local.json').write_text(json.dumps(dict(market_data_dir=str(market))))
 def run(pair):
  side,row=pair
  high=side=='vhigh_tail';ref=Path('.') if high else Path('../vlow_tail')

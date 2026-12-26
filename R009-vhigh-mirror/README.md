@@ -4,7 +4,7 @@
 
 ## Quantum 归档
 
-共 111 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。未入选的运行保留本地，Git 保存汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
+共 111 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。旧工作树已清理，原始报告按清单从 Quantum 恢复，Git 保留汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
 
 ## 已结案 · 采用 I007 Free7
 
@@ -21,7 +21,7 @@ R009 结案时暂留以下两个方向，后续决定见页首。
 
 在 master 编译 ./cmd/backtest，用 run7.py 生成的 Free7 作业和相同行情副本，策略名改 vhigh_tail，版本标记 VHigh-010，参数按正式默认套装的 15 个键取原值。将研究输出中 r009_vhigh 统一为 vhigh_tail 后，逐币比较 backtest.trade.jsonl、backtest.rounds.jsonl 和 backtest.equity.jsonl，全部字节一致。1058 次成交、218 轮，净额 −19.99 U。此项验证迁移一致性，未增加独立样本。
 
-后续清理提交 a459eab 移除实验命名和固定为假的 window_allowed 诊断字段，修正回放说明，未改变交易判断。全量测试与 vet 再次通过。验收原始输出已移至研究工作树 .tmp/experiments/r009/master-187a8cd/ 下，按 master_run 查找，验收工具保存在同级 r009check 目录。
+后续清理提交 a459eab 移除实验命名和固定为假的 window_allowed 诊断字段，修正回放说明，未改变交易判断。全量测试与 vet 再次通过。验收报告按 master_run 从 Quantum 恢复。
 
 ## [I007 · R2 取消退热前置条件](I007.md)
 
@@ -61,4 +61,4 @@ VHigh-006 已完成 90 次对照。C 独占在本批净额和回撤领先，需�
 
 从 TDealBot/research/vhigh_tail 运行。旧 VHigh-003 与 VHigh-004 共 36 份六文件目录按原 ID 复制到 output/backtests，均校验原件。原始 1H 仅归档。15m 每币 100 U，10 倍，固定 1500 U 合并逐分钟权益变化，区间外冻结。费用双边各 0.06%，期末按末价估值，不模拟强平、滑点和资金费。165 次回测全部按原时间区间和预热执行。各币时间及收盘价指纹一致。样本已用于研究，不构成独立验证。
 
-保留 [完整输入](inputs.json)。本地 .tmp/experiments/r009/data 是与原对照一致的行情副本，含 EIGEN 聚合预热。复跑前在干净的实验提交下配置 config/backtest.local.json 指向此目录，结束后恢复原设置。构建 go build -buildvcs=true -o bin/r009.exe ./cmd/backtest。脚本从该工作树调用，路径前缀为 ../../../ResearchNotes/R009-vhigh-mirror/。在新的实验目录运行 run.py full old no05 no67 no07 no09 no10 first30 first40 cool15 cool20，已有 .result 会跳过。verify.py 对比原 30 份 15m 成交、轮次与权益，仅统一策略名。analyze.py 按 .result 汇总，复跑请使用档案副本以保留已有索引。完整本地原件保留，远端归档范围见本页清单。
+保留 [完整输入](inputs.json)。复跑使用[正式行情库](../quantum-r009-r011.md#bitget-行情来源)，已包含 EIGEN 预热线。构建 go build -buildvcs=true -o bin/r009.exe ./cmd/backtest。脚本从该工作树调用，路径前缀为 ../../../ResearchNotes/R009-vhigh-mirror/。在新的实验目录运行 run.py full old no05 no67 no07 no09 no10 first30 first40 cool15 cool20，已有 .result 会跳过。verify.py 对比原 30 份 15m 成交、轮次与权益，仅统一策略名。analyze.py 按 .result 汇总，复跑请使用档案副本以保留已有索引。早期原始对照已清理，verify.py 仅记录当时的对比方法。
