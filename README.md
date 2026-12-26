@@ -10,4 +10,4 @@
 | [R006 动态核心仓](R006-vlow-core/README.md) | 已结案 · I001–I003 | 保留 C40，W2 默认开启，沿用 Q1W 解除规则。正式策略不变 |
 | [R007 VLow W2 环境管理](R007-vlow-w2-crossing/README.md) | 已结案 · I001–I020 | 最终选定 P4-N50 + 新 A8+（I019），正式策略未修改 |
 | [R008 动态滑窗](R008-vlow-window/README.md) | 已结案 · I001–I003 | 用户确认维持正式基准，首仓与加仓的动态滑窗上限均为 10 根 |
-| [R009 VHigh 镜像消融](R009-vhigh-mirror/README.md) | I004 减仓后路径 | 以 C 独占为研究基准，完成 128 次减仓后机会分析。未更改正式版 |
+| [R009 VHigh 镜像消融](R009-vhigh-mirror/README.md) | I005 前低接回 | 完成固定一档、四根有效与 R2、R3 的对照，保留 C 独占。未更改正式版 |
