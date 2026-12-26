@@ -15,6 +15,8 @@
 
 在 master 编译 ./cmd/backtest，用 run7.py 生成的 Free7 作业和相同行情副本，策略名改 vhigh_tail，版本标记 VHigh-010，参数按正式默认套装的 15 个键取原值。将研究输出中 r009_vhigh 统一为 vhigh_tail 后，逐币比较 backtest.trade.jsonl、backtest.rounds.jsonl 和 backtest.equity.jsonl，全部字节一致。1058 次成交、218 轮，净额 −19.99 U。此项验证迁移一致性，未增加独立样本。
 
+后续清理提交 a459eab 移除实验命名和固定为假的 window_allowed 诊断字段，修正回放说明，未改变交易判断。全量测试与 vet 再次通过。验收原始输出已移至研究工作树 .tmp/experiments/r009/master-187a8cd/ 下，按 master_run 查找，验收工具保存在同级 r009check 目录。
+
 ## [I007 · R2 取消退热前置条件](I007.md)
 
 新增 16 次接回，净增 7.21 U，增益集中。
