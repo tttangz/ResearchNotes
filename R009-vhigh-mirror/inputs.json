@@ -1,0 +1,1338 @@
+{
+  "ab": {
+    "run-15m-BCHUSDT-2026-12-11.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "BCHUSDT",
+        "start": "2026-12-11T12:00",
+        "end": "2026-12-12T06:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-BLESSUSDT-2026-11-24.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "BLESSUSDT",
+        "start": "2026-11-24T22:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-BTWUSDT-2026-12-09.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "BTWUSDT",
+        "start": "2026-12-09T03:00",
+        "end": "2026-12-19T03:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-EIGENUSDT-2026-12-16.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "EIGENUSDT",
+        "start": "2026-12-16T20:00",
+        "end": "2026-12-21T11:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-ERAUSDT-2026-10-25.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ERAUSDT",
+        "start": "2026-10-25T00:00",
+        "end": "2026-11-10T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-ETHUSDT-2026-12-08.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ETHUSDT",
+        "start": "2026-12-08T09:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-INITUSDT-2026-11-09.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "INITUSDT",
+        "start": "2026-11-09T19:00",
+        "end": "2026-12-21T02:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-PHAUSDT-2026-10-02.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "PHAUSDT",
+        "start": "2026-10-02T11:00",
+        "end": "2026-10-26T18:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-RIVERUSDT-2026-12-11.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "RIVERUSDT",
+        "start": "2026-12-11T00:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-SKYAIUSDT-2026-11-29.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "SKYAIUSDT",
+        "start": "2026-11-29T02:00",
+        "end": "2026-12-23T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-SOXLUSDT-2026-12-16.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "SOXLUSDT",
+        "start": "2026-12-16T06:00",
+        "end": "2026-12-18T06:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-STRKUSDT-2026-12-23.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "STRKUSDT",
+        "start": "2026-12-23T09:00",
+        "end": "2026-12-24T01:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-SYNUSDT-2026-12-10.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "SYNUSDT",
+        "start": "2026-12-10T16:00",
+        "end": "2026-12-18T20:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-USELESSUSDT-2026-12-04.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "USELESSUSDT",
+        "start": "2026-12-04T12:00",
+        "end": "2026-12-15T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-ZROUSDT-2026-10-30.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ZROUSDT",
+        "start": "2026-10-30T06:00",
+        "end": "2026-11-02T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-1H-ETHUSDT-2026-12-08.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ETHUSDT",
+        "start": "2026-12-08T09:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "1H"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-1H-ETHUSDT-2026-12-23.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ETHUSDT",
+        "start": "2026-12-23T01:00",
+        "end": "2026-12-24T18:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "1H"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-1H-USELESSUSDT-2026-12-04.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-003",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "USELESSUSDT",
+        "start": "2026-12-04T12:00",
+        "end": "2026-12-15T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "1H"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    }
+  },
+  "new": {
+    "run-15m-BCHUSDT-2026-12-11.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "BCHUSDT",
+        "start": "2026-12-11T12:00",
+        "end": "2026-12-12T06:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-BLESSUSDT-2026-11-24.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "BLESSUSDT",
+        "start": "2026-11-24T22:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-BTWUSDT-2026-12-09.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "BTWUSDT",
+        "start": "2026-12-09T03:00",
+        "end": "2026-12-19T03:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-EIGENUSDT-2026-12-16.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "EIGENUSDT",
+        "start": "2026-12-16T20:00",
+        "end": "2026-12-21T11:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-ERAUSDT-2026-10-25.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ERAUSDT",
+        "start": "2026-10-25T00:00",
+        "end": "2026-11-10T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-ETHUSDT-2026-12-08.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ETHUSDT",
+        "start": "2026-12-08T09:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-INITUSDT-2026-11-09.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "INITUSDT",
+        "start": "2026-11-09T19:00",
+        "end": "2026-12-21T02:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-PHAUSDT-2026-10-02.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "PHAUSDT",
+        "start": "2026-10-02T11:00",
+        "end": "2026-10-26T18:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-RIVERUSDT-2026-12-11.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "RIVERUSDT",
+        "start": "2026-12-11T00:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-SKYAIUSDT-2026-11-29.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "SKYAIUSDT",
+        "start": "2026-11-29T02:00",
+        "end": "2026-12-23T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-SOXLUSDT-2026-12-16.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "SOXLUSDT",
+        "start": "2026-12-16T06:00",
+        "end": "2026-12-18T06:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-STRKUSDT-2026-12-23.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "STRKUSDT",
+        "start": "2026-12-23T09:00",
+        "end": "2026-12-24T01:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-SYNUSDT-2026-12-10.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "SYNUSDT",
+        "start": "2026-12-10T16:00",
+        "end": "2026-12-18T20:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-USELESSUSDT-2026-12-04.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "USELESSUSDT",
+        "start": "2026-12-04T12:00",
+        "end": "2026-12-15T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-15m-ZROUSDT-2026-10-30.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ZROUSDT",
+        "start": "2026-10-30T06:00",
+        "end": "2026-11-02T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "15m"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-1H-ETHUSDT-2026-12-08.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ETHUSDT",
+        "start": "2026-12-08T09:00",
+        "end": "2026-12-20T21:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "1H"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-1H-ETHUSDT-2026-12-23.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "ETHUSDT",
+        "start": "2026-12-23T01:00",
+        "end": "2026-12-24T18:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "1H"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    },
+    "run-1H-USELESSUSDT-2026-12-04.json": {
+      "strategy_name": "vhigh_tail",
+      "research_version": "VHigh-004",
+      "market": {
+        "exchange": "bitget",
+        "symbol": "USELESSUSDT",
+        "start": "2026-12-04T12:00",
+        "end": "2026-12-15T00:00",
+        "raw_interval": "1m",
+        "use_cache": true
+      },
+      "trading": {
+        "usdt_num": 100,
+        "leverage": 10,
+        "signal_interval": "1H"
+      },
+      "params": {
+        "entry_max_ema_deviation_ratio": 0.05,
+        "entry_max_ema_distance_atr": 2.5,
+        "entry_min_ema_deviation_ratio": 0.025,
+        "first_budget_enabled": 1,
+        "first_budget_ratio": 0.2,
+        "large_tail_acceleration_base_ratio": 0.05,
+        "large_tail_extreme_one_bar_ratio": 0.2,
+        "large_tail_extreme_three_bar_ratio": 0.35,
+        "large_tail_extreme_two_bar_ratio": 0.25,
+        "profit_guard_enabled": 1,
+        "profit_guard_keep_ratio": 0.5,
+        "profit_guard_start_ratio": 0.02,
+        "small_tail_cooling_risk_ratio": 0.08,
+        "small_tail_lower_atr": 2,
+        "small_tail_lower_ratio": 0.03,
+        "small_tail_upper_atr": 4,
+        "small_tail_upper_ratio": 0.08,
+        "tail_float_margin_ratio": 0.3,
+        "v_high_distance_atr": 6,
+        "v_high_distance_max_ratio": 0.12,
+        "v_high_distance_min_ratio": 0.06
+      }
+    }
+  }
+}
