@@ -1,0 +1,14 @@
+{
+  "catalog": "../samples20-eigen.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "W9",
+      "workdir": "../../../TDealBot/research/vlow_tail",
+      "cli": "bin/r008W9e.exe",
+      "template": "W9.json",
+      "research_version": "R008-W9",
+      "params": {}
+    }
+  ]
+}

@@ -9,5 +9,5 @@
 | [R005 双 V 配对与震荡环境](R005-vlow-double-v/README.md) | [已结案 · SKYAI 与震荡环境指标](R005-vlow-double-v/handoff.md) | 维持正式版，仅保留方案 4 作为历史候选。震荡环境指标暂缓，留作震荡型策略研究线索 |
 | [R006 动态核心仓](R006-vlow-core/README.md) | 已结案 · I001–I003 | 保留 C40，W2 默认开启，沿用 Q1W 解除规则。正式策略不变 |
 | [R007 VLow W2 环境管理](R007-vlow-w2-crossing/README.md) | 已结案 · I001–I020 | 最终选定 P4-N50 + 新 A8+（I019），正式策略未修改 |
-| [R008 动态滑窗](R008-vlow-window/README.md) | 研究中 · 人机共同研究 | [I002](R008-vlow-window/I002/README.md) 上限 11、12 根已测，等待讨论 |
+| [R008 动态滑窗](R008-vlow-window/README.md) | 研究中 · 人机共同研究 | [I003](R008-vlow-window/I003/README.md) 上限 9、8 根已测，等待讨论 |
 
