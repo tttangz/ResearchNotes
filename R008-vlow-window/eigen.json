@@ -1,0 +1,12 @@
+[
+  {
+    "id": "EIGEN",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "EIGENUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-16T19:45",
+    "end": "2026-12-21T11:00"
+  }
+]

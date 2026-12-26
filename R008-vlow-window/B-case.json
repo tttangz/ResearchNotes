@@ -1,0 +1,14 @@
+{
+  "catalog": "case.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "B",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/B.exe",
+      "template": "B.json",
+      "research_version": "R008-B",
+      "params": {}
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "catalog": "eigen.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "B",
+      "workdir": "../../TDealBot/research/vlow_tail",
+      "cli": "bin/eB.exe",
+      "template": "B.json",
+      "research_version": "R008-B",
+      "params": {}
+    }
+  ]
+}

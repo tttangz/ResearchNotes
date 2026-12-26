@@ -1,0 +1,172 @@
+[
+  {
+    "id": "COLLECT",
+    "group": "full",
+    "exchange": "binance",
+    "symbol": "COLLECTUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-05T00:00",
+    "end": "2026-12-19T12:00"
+  },
+  {
+    "id": "BCH",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "BCHUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-11T12:00",
+    "end": "2026-12-12T06:00"
+  },
+  {
+    "id": "BLESS",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "BLESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-24T22:00",
+    "end": "2026-12-20T21:00"
+  },
+  {
+    "id": "BTW",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "BTWUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-09T03:00",
+    "end": "2026-12-19T03:00"
+  },
+  {
+    "id": "ERA",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "ERAUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-10-25T00:00",
+    "end": "2026-11-10T00:00"
+  },
+  {
+    "id": "ETH",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "ETHUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-08T09:00",
+    "end": "2026-12-20T21:00"
+  },
+  {
+    "id": "ETH_1H",
+    "group": "hourly",
+    "exchange": "bitget",
+    "symbol": "ETHUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "1H",
+    "start": "2026-12-08T09:00",
+    "end": "2026-12-20T21:00"
+  },
+  {
+    "id": "ETH_2_1H",
+    "group": "hourly",
+    "exchange": "bitget",
+    "symbol": "ETHUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "1H",
+    "start": "2026-12-23T01:00",
+    "end": "2026-12-24T18:00"
+  },
+  {
+    "id": "INIT",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "INITUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-09T19:00",
+    "end": "2026-12-21T02:00"
+  },
+  {
+    "id": "PHA",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "PHAUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-10-02T11:00",
+    "end": "2026-10-26T18:00"
+  },
+  {
+    "id": "RIVER",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "RIVERUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-11T00:00",
+    "end": "2026-12-20T21:00"
+  },
+  {
+    "id": "SKYAI",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "SKYAIUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-11-29T02:00",
+    "end": "2026-12-23T00:00"
+  },
+  {
+    "id": "SOXL",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "SOXLUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-16T06:00",
+    "end": "2026-12-18T06:00"
+  },
+  {
+    "id": "SYN",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "SYNUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-10T16:00",
+    "end": "2026-12-18T20:00"
+  },
+  {
+    "id": "USELESS",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "USELESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-04T12:00",
+    "end": "2026-12-15T00:00"
+  },
+  {
+    "id": "USELESS_1H",
+    "group": "hourly",
+    "exchange": "bitget",
+    "symbol": "USELESSUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "1H",
+    "start": "2026-12-04T12:00",
+    "end": "2026-12-15T00:00"
+  },
+  {
+    "id": "ZRO",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "ZROUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-10-30T06:00",
+    "end": "2026-11-02T00:00"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "STRK",
+    "group": "full",
+    "exchange": "bitget",
+    "symbol": "STRKUSDT",
+    "raw_interval": "1m",
+    "signal_interval": "15m",
+    "start": "2026-12-23T09:00",
+    "end": "2026-12-24T01:00"
+  }
+]
