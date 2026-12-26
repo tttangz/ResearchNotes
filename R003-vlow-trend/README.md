@@ -1,5 +1,7 @@
 # R003 VLow 结构趋势优化
 
+> 原长期分支已归档。W2 和浮盈门槛口径已变化。后续决定与理由见[决策沿革](../decision-history.md)。
+
 当前使用 `TDealBot/research/vlow_tail/`，分支 `research/vlow_tail`。见 [I046 合并回归验证](I046-merge.md) 与 [I049 加仓结论](S04-validation.md#i049-结果)。[I047 首批冻结验证](S04-validation.md) 已完成三段 Bitget 合约与币安 COLLECT 永续。X10 历史版本保留，F 叠加对照见 [I085](I085-tail.md)。
 
 ## VLow 交易理念与研究共识
