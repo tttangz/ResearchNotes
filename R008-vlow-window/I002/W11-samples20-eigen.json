@@ -1,0 +1,14 @@
+{
+  "catalog": "../samples20-eigen.json",
+  "select": {},
+  "variants": [
+    {
+      "name": "W11",
+      "workdir": "../../../TDealBot/research/vlow_tail",
+      "cli": "bin/r008W11e.exe",
+      "template": "W11.json",
+      "research_version": "R008-W11",
+      "params": {}
+    }
+  ]
+}
