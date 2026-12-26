@@ -9,6 +9,12 @@
 - 利润安全垫。以接回后按当前全平线退出的整轮净额决定是否允许额外半档，不改变普通加仓和退出。
 - 小鱼尾仓位阈值。按剩余仓位分组研究启动与减仓门槛，观察大盈利回吐和反复减仓。
 
+## 正式版验收
+
+本地 master 187a8cd 已采用，未推送、未部署。正式版仅保留选定行为，无研究开关。go vet ./... 和 go test ./... 通过。[15 币验收索引](acceptance.csv) 记录两侧运行 ID。
+
+在 master 编译 ./cmd/backtest，用 run7.py 生成的 Free7 作业和相同行情副本，策略名改 vhigh_tail，版本标记 VHigh-010，参数按正式默认套装的 15 个键取原值。将研究输出中 r009_vhigh 统一为 vhigh_tail 后，逐币比较 backtest.trade.jsonl、backtest.rounds.jsonl 和 backtest.equity.jsonl，全部字节一致。1058 次成交、218 轮，净额 −19.99 U。此项验证迁移一致性，未增加独立样本。
+
 ## [I007 · R2 取消退热前置条件](I007.md)
 
 新增 16 次接回，净增 7.21 U，增益集中。

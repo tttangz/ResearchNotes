@@ -10,4 +10,4 @@
 | [R006 动态核心仓](R006-vlow-core/README.md) | 已结案 · I001–I003 | 保留 C40，W2 默认开启，沿用 Q1W 解除规则。正式策略不变 |
 | [R007 VLow W2 环境管理](R007-vlow-w2-crossing/README.md) | 已结案 · I001–I020 | 最终选定 P4-N50 + 新 A8+（I019），正式策略未修改 |
 | [R008 动态滑窗](R008-vlow-window/README.md) | 已结案 · I001–I003 | 用户确认维持正式基准，首仓与加仓的动态滑窗上限均为 10 根 |
-| [R009 VHigh 镜像消融](R009-vhigh-mirror/README.md) | 已结案 · I007 | 选定 C 独占、不限退热 R2 半档，后续仅研究利润安全垫和小鱼尾仓位阈值 |
+| [R009 VHigh 镜像消融](R009-vhigh-mirror/README.md) | 已结案 · I007 | master 187a8cd 已采用 C 独占、不限退热 R2 半档，15 币复验一致，后续仅研究利润安全垫和小鱼尾仓位阈值 |
