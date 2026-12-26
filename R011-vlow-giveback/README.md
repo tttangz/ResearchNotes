@@ -1,5 +1,9 @@
 # R011 VLow 小鱼尾重仓回吐
 
+## Quantum 归档
+
+共 45 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。未入选的运行保留本地，Git 保存汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
+
 ## 已结案 · 维持原版
 
 用户确认不采用重仓收紧。master 40029f4 的 VLow 代码及套装未变。正式版 VLow-095 对比 I001 的正式对照，15 币成交、轮次与分钟权益逐字节一致。1237 次成交，净额 +851.3153 U，最大权益回撤 5.0865%。[验收索引](acceptance.csv) · [联合复验方法](../R010-vhigh-giveback/README.md)。未部署。

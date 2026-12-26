@@ -1,5 +1,9 @@
 # R009 VHigh 镜像消融
 
+## Quantum 归档
+
+共 111 份[完整回测及 SHA-256](quantum.csv)，按 `backtests/<run_id>.zip` 保存。每份均经 verify 回读并与本地六个文件比对，结果 identical。未入选的运行保留本地，Git 保存汇总和运行索引。参见[归档范围和行情恢复](../quantum-r009-r011.md)。
+
 ## 已结案 · 采用 I007 Free7
 
 用户选定 6851854 的不限退热 R2 半档。01～04 不变，保留 06、08，去除 05、07、10。小鱼尾按模式 C 持续独占。仅小鱼尾部分减仓成交登记，随后新发新 V 的前四根触发可额外加半档。其余候选全部淘汰，以下按时间保留原始证据。15 币样本净额 −19.99 U，最大回撤 19.20%，增益集中，未做样本外验证。专用脚本留档。
@@ -11,7 +15,7 @@
 
 ## 正式版验收
 
-本地 master 187a8cd 已采用，未推送、未部署。正式版仅保留选定行为，无研究开关。go vet ./... 和 go test ./... 通过。[15 币验收索引](acceptance.csv) 记录两侧运行 ID。
+本地 master 187a8cd 已采用，未部署。正式版仅保留选定行为，无研究开关。go vet ./... 和 go test ./... 通过。[15 币验收索引](acceptance.csv) 记录两侧运行 ID。
 
 在 master 编译 ./cmd/backtest，用 run7.py 生成的 Free7 作业和相同行情副本，策略名改 vhigh_tail，版本标记 VHigh-010，参数按正式默认套装的 15 个键取原值。将研究输出中 r009_vhigh 统一为 vhigh_tail 后，逐币比较 backtest.trade.jsonl、backtest.rounds.jsonl 和 backtest.equity.jsonl，全部字节一致。1058 次成交、218 轮，净额 −19.99 U。此项验证迁移一致性，未增加独立样本。
 
@@ -55,4 +59,4 @@ VHigh-006 已完成 90 次对照。C 独占在本批净额和回撤领先，需�
 
 从 TDealBot/research/vhigh_tail 运行。旧 VHigh-003 与 VHigh-004 共 36 份六文件目录按原 ID 复制到 output/backtests，均校验原件。原始 1H 仅归档。15m 每币 100 U，10 倍，固定 1500 U 合并逐分钟权益变化，区间外冻结。费用双边各 0.06%，期末按末价估值，不模拟强平、滑点和资金费。165 次回测全部按原时间区间和预热执行。各币时间及收盘价指纹一致。样本已用于研究，不构成独立验证。
 
-保留 [完整输入](inputs.json)。本地 .tmp/experiments/r009/data 是与原对照一致的行情副本，含 EIGEN 聚合预热。复跑前在干净的实验提交下配置 config/backtest.local.json 指向此目录，结束后恢复原设置。构建 go build -buildvcs=true -o bin/r009.exe ./cmd/backtest。脚本从该工作树调用，路径前缀为 ../../../ResearchNotes/R009-vhigh-mirror/。在新的实验目录运行 run.py full old no05 no67 no07 no09 no10 first30 first40 cool15 cool20，已有 .result 会跳过。verify.py 对比原 30 份 15m 成交、轮次与权益，仅统一策略名。analyze.py 按 .result 汇总，复跑请使用档案副本以保留已有索引。原始行情和报告仅在本机。
+保留 [完整输入](inputs.json)。本地 .tmp/experiments/r009/data 是与原对照一致的行情副本，含 EIGEN 聚合预热。复跑前在干净的实验提交下配置 config/backtest.local.json 指向此目录，结束后恢复原设置。构建 go build -buildvcs=true -o bin/r009.exe ./cmd/backtest。脚本从该工作树调用，路径前缀为 ../../../ResearchNotes/R009-vhigh-mirror/。在新的实验目录运行 run.py full old no05 no67 no07 no09 no10 first30 first40 cool15 cool20，已有 .result 会跳过。verify.py 对比原 30 份 15m 成交、轮次与权益，仅统一策略名。analyze.py 按 .result 汇总，复跑请使用档案副本以保留已有索引。完整本地原件保留，远端归档范围见本页清单。
