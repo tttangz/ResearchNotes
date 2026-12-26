@@ -1,5 +1,9 @@
 # R009 VHigh 镜像消融
 
+## [I002 · 固定 06、08 的八组对照](I002.md)
+
+已完成 120 次回测。双关净额最高，退热 8% 单开组合回撤最低。尚未采用。
+
 ## I001 · 已完成单项对照
 
 用户要求以已提交的镜像版为起点开展离线消融。研究分支 research/vhigh_tail 合并 master c21ed8919e8b633913a97c9face4b5b554686fcd 后为 8170c6661a53492d66e40b06146d5f7dfccb3043。VHigh-005 实验提交 8eed85302987690bf2a4fad48c7111a220d53134，策略 strategy/research/r009_vhigh，结构指标 indicators/research/r009/vshape 均取自上述 master。仅 CLI 注册，保留 R002。未改正式版，未部署。当前没有选定新参数。
