@@ -1,0 +1,80 @@
+from pathlib import Path
+import csv,json,hashlib,re,collections
+n=Path(__file__).resolve().parent
+b=Path('.tmp/experiments/r009')
+prior={r[1]:r[-1] for r in list(csv.reader((n/'runs.csv').open(encoding='utf-8-sig')))[1:]}
+windows={};groups=collections.defaultdict(collections.Counter);detail=[]
+rows=[];totals=[];prices={}
+for name in 'A3 C3 C4 B8 B15 B20'.split():
+ files=sorted(b.glob(name+'-*.result'))
+ import time
+ for _ in range(90):
+  if len(files)==15:break
+  time.sleep(1)
+  files=sorted(b.glob(name+'-*.result'))
+ assert len(files)==15
+ changes=collections.defaultdict(float);pnl={};dd=[];events=rounds=0
+ for f in files:
+  id=json.loads(f.read_text())['run_id'];p=Path('output/backtests')/id
+  d=json.loads((p/'backtest.report.json').read_bytes());t=d['total'];s=d['symbol'][:-4]
+  assert d['git_commit'].startswith('5516692') and d['processed_bars']==d['planned_bars'] and d['warmup_bars']==600 and not d['quality']['gaps'] and not d['quality']['errors'] and not d['quality']['warmup_gaps']
+  pnl[s]=t['net_pnl'];dd.append(t['max_drawdown_rate']['rate']*100);events+=d['trade_event_count'];rounds+=t['completed_rounds']
+  h=hashlib.sha256();prev=0
+  data=(p/'backtest.equity.jsonl').read_bytes()
+  points=re.findall(rb'"time_ms":(\d+),"close":([^,]+),"total":\{[^\n]*?"net_pnl":([^,]+)',data)
+  assert len(points)==d['processed_bars']
+  for ts,pr,z in points:
+   h.update(ts+b','+pr+b'\n');v=float(z);changes[int(ts)]+=v-prev;prev=v
+  assert abs(prev-pnl[s])<1e-7 and prices.setdefault(s,h.hexdigest())==h.hexdigest()
+  assert h.hexdigest()==prior[s]
+  cfg=d['params'];c=int(name[1:]) if name.startswith('B') else 0;g=0;mode={'A3':1,'C3':2,'C4':3}.get(name,0)
+  assert [cfg[k] for k in ['first_budget_enabled','disable_platform','disable_breakout','disable_cooling','small_tail_cooling_risk_ratio','profit_guard_enabled','profit_guard_start_ratio','profit_guard_keep_ratio','tail_float_margin_ratio']]==[0,0,1,mode,(c or 8)/100,g,.02,.5,.30]
+  assert d['leverage']==10 and d['usdt_num']==100 and d['signal_interval']=='15m'
+  assert b'platform_breakout_add' not in (p/'backtest.trade.jsonl').read_bytes()
+  logs=(p/'backtest.log.jsonl').read_bytes().count(b'small_tail_protection_retained')
+  assert c or logs==0
+  log=(p/'backtest.log.jsonl').read_bytes()
+  cooled=log.count(b'small_tail_cooled')
+  assert mode<2 or not cooled
+  groups[name]['cooled']+=cooled
+  groups[name]['shared']+=(p/'backtest.snapshot.jsonl').read_bytes().count(b'"window_allowed":true')
+  for tr in map(json.loads,(p/'backtest.trade.jsonl').open(encoding='utf8')):
+   k=tr['extra']['reason_trace']['key']
+   if k in ('ema_deviation_reduction','four_window_breakout_reduction'):groups[name][k]+=1
+  if mode<2:
+   old=Path('output/backtests')/json.loads((b/f'c{c}g0-{s}USDT.result').read_text())['run_id']
+   for path in ['trade','rounds','equity']:
+    file='backtest.'+path+'.jsonl'
+    assert (p/file).read_bytes()==(old/file).read_bytes()
+
+  groups[name]['retained']+=logs
+  series=[float(x[2]) for x in points]
+  if name=='A3':
+   px=[float(x[1]) for x in points];next_i=0;windows[s]=[]
+   for r in map(json.loads,(p/'backtest.rounds.jsonl').open(encoding='utf8')):
+    i=(r['open_ms']-int(points[0][0]))//60000
+    if i<next_i or i+1440>=len(px):continue
+    hit=next((k for k in range(1,1441) if px[i+k]<=.95*px[i]),None)
+    label='未达' if hit is None else ('早达' if hit<=240 else '迟达')
+    windows[s].append((i,label));next_i=i+1441
+  for i,label in windows[s]:
+   before=series[i-1] if i else 0
+   delta=series[i+1440]-before
+   groups[name][label]+=delta;groups[name][label+'4h']+=series[i+240]-before
+   detail.append([name,s,int(points[i][0]),label,series[i+240]-before,delta])
+  rows.append([name,s,id,pnl[s],dd[-1],d['trade_event_count'],t['completed_rounds'],t['unrealized_pnl'],prices[s]])
+ eq=peak=1500;draw=0
+ for ts,z in sorted(changes.items()):
+  eq+=z;peak=max(peak,eq);draw=max(draw,100*(1-eq/peak))
+ if name=='A3':base=pnl
+ three=[pnl[s] for s in ['SKYAI','BLESS','INIT']]
+ row=[name,sum(pnl.values()),draw,max(dd),events,rounds,*three,sum(pnl.values())-sum(three),sum(pnl[k]>base[k]+1e-7 for k in pnl),sum(pnl[k]<base[k]-1e-7 for k in pnl)]
+ print(*[round(x,2) if isinstance(x,float) else x for x in row],flush=True);totals.append(row)
+for file,header,vals in [('runs','版本 币种 run_id 净额 最大回撤% 成交 已平轮次 浮盈 行情指纹',rows),('summary','版本 净额 组合回撤% 最差单币回撤% 成交 已平轮次 SKYAI BLESS INIT 其余12币 改善数 恶化数',totals)]:
+ with (n/('I003-'+file+'.csv')).open('w',encoding='utf-8-sig',newline='') as f:
+  w=csv.writer(f);w.writerow(header.split());w.writerows(vals)
+
+print(collections.Counter(x[3] for x in detail if x[0]=='A3'))
+for name,g in groups.items():print(name,{k:round(v,2) for k,v in g.items()})
+with (n/'I003-windows.csv').open('w',encoding='utf-8-sig',newline='') as f:
+ w=csv.writer(f);w.writerow(['组合','币种','首仓成交ms','首次跌5%','前4小时净额','24小时净额']);w.writerows(detail)
